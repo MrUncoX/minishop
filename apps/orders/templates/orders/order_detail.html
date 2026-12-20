@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{% translate "Order details" %} | {% translate "minishop" %}{% endblock %}
+
+{% block extra_css %}<link href="{% static 'orders/css/orders.css' %}" rel="stylesheet">{% endblock %}
+
+{% block content %}
+<div class="row g-4">
+  <div class="col-lg-7">
+    <div class="app-card">
+      <div class="card-body p-4">
+        <h1 class="h4 page-title mb-3">{% translate "Order details" %} #{{ order.order_number }}</h1>
+        <h2 class="h6 text-muted mb-3">{% translate "Items" %}</h2>
+        <div class="table-responsive">
+          <table class="table table-sm align-middle">
+            <thead>
+              <tr>
+                <th>{% translate "Product" %}</th>
+                <th>{% translate "Unit price" %}</th>
+                <th>{% translate "Quantity" %}</th>
+                <th>{% translate "Line total" %}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for item in order.items.all %}
+              <tr>
+                <td>{{ item.product_name }}</td>
+                <td>{{ item.unit_price }} Toman</td>
+                <td>{{ item.quantity }}</td>
+                <td>{{ item.line_total }} Toman</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <p class="d-flex justify-content-between mb-2"><span>{% translate "Subtotal" %}</span><span>{{ order.subtotal }} Toman</span></p>
+        <p class="d-flex justify-content-between mb-0 fw-bold"><span>{% translate "Total" %}</span><span>{{ order.total }} Toman</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="app-card">
+      <div class="card-body p-4">
+        <h2 class="h5 page-title mb-3">{% translate "Shipping address" %}</h2>
+        <p class="mb-1">{{ order.first_name }} {{ order.last_name }}</p>
+        <p class="mb-1">{{ order.phone }}</p>
+        <p class="mb-1">{{ order.province }} / {{ order.city }}</p>
+        <p class="mb-1">{{ order.full_address }}</p>
+        <p class="mb-3">{{ order.postal_code }}</p>
+        <hr>
+        <p class="mb-1">{% translate "Order status" %}: <span class="status-badge status-{{ order.status|lower }}">{{ order.get_status_display }}</span></p>
+        <p class="mb-3">{% translate "Payment status" %}: <span class="status-badge status-{{ order.payment_status|lower }}">{{ order.get_payment_status_display }}</span></p>
+        <hr>
+        <div class="alert alert-warning small">{% translate "This is a simulated payment. No real payment is processed and no financial data is collected." %}</div>
+        {% if order.payment_status == "Pending" %}
+        <form method="post" action="{% url 'orders:payment' order.id 'success' %}" class="mb-2">
+          {% csrf_token %}
+          <button type="submit" class="btn btn-success w-100">{% translate "Pay successfully" %}</button>
+        </form>
+        <form method="post" action="{% url 'orders:payment' order.id 'failed' %}">
+          {% csrf_token %}
+          <button type="submit" class="btn btn-outline-danger w-100">{% translate "Simulate failed payment" %}</button>
+        </form>
+        {% else %}
+        <a href="{% url 'orders:payment_result' order.id %}" class="btn btn-outline-primary w-100">{% translate "Payment result" %}</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+<div class="mt-4">
+  <a href="{% url 'orders:history' %}" class="btn btn-outline-primary">{% translate "Back to orders" %}</a>
+</div>
+{% endblock %}

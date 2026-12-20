@@ -1,0 +1,92 @@
+.dashboard-sidebar {
+  background-color: var(--minishop-navy);
+  min-height: 100vh;
+}
+
+.dashboard-brand {
+  display: block;
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  padding: .5rem 0 1rem;
+  text-decoration: none;
+}
+
+.dashboard-nav .nav-link {
+  color: rgba(255, 255, 255, .8);
+  border-radius: var(--minishop-radius);
+  margin-bottom: .15rem;
+}
+
+.dashboard-nav .nav-link:hover,
+.dashboard-nav .nav-link.active {
+  color: #fff;
+  background-color: rgba(255, 255, 255, .12);
+}
+
+.stat-card .stat-label {
+  color: var(--minishop-muted);
+  font-size: .85rem;
+}
+
+.stat-card .stat-value {
+  color: var(--minishop-navy);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.dashboard-table td,
+.dashboard-table th {
+  vertical-align: middle;
+}
+
+.dashboard-form input[type="text"],
+.dashboard-form input[type="email"],
+.dashboard-form input[type="number"],
+.dashboard-form input[type="password"],
+.dashboard-form input[type="file"],
+.dashboard-form select,
+.dashboard-form textarea {
+  width: 100%;
+  padding: .5rem .75rem;
+  border: 1px solid var(--minishop-border);
+  border-radius: var(--minishop-radius);
+  background-color: var(--minishop-surface);
+  color: var(--minishop-text);
+}
+
+.badge-status-Success,
+.badge-status-Confirmed,
+.badge-status-Delivered {
+  background-color: var(--minishop-success);
+}
+
+.badge-status-Failed,
+.badge-status-Cancelled {
+  background-color: var(--minishop-danger);
+}
+
+.badge-status-Pending,
+.badge-status-Shipped {
+  background-color: var(--minishop-blue);
+}
+
+.dashboard-actions form {
+  display: inline-block;
+  margin-bottom: .25rem;
+}
+
+@media (max-width: 991.98px) {
+  .dashboard-sidebar {
+    min-height: auto;
+  }
+
+  .dashboard-nav {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+  }
+
+  .dashboard-nav .nav-item {
+    margin-right: .25rem;
+  }
+}

@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{% translate "Order history" %} | {% translate "minishop" %}{% endblock %}
+
+{% block extra_css %}<link href="{% static 'orders/css/orders.css' %}" rel="stylesheet">{% endblock %}
+
+{% block content %}
+<div class="row">
+  <div class="col-12">
+    <h1 class="h3 mb-4 page-title">{% translate "Order history" %}</h1>
+    {% if orders %}
+    <div class="table-responsive">
+      <table class="table align-middle order-table">
+        <thead>
+          <tr>
+            <th>{% translate "Order number" %}</th>
+            <th>{% translate "Date" %}</th>
+            <th>{% translate "Status" %}</th>
+            <th>{% translate "Payment status" %}</th>
+            <th>{% translate "Total" %}</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for order in orders %}
+          <tr>
+            <td>{{ order.order_number }}</td>
+            <td>{{ order.created_at|date:"Y-m-d H:i" }}</td>
+            <td><span class="status-badge status-{{ order.status|lower }}">{{ order.get_status_display }}</span></td>
+            <td><span class="status-badge status-{{ order.payment_status|lower }}">{{ order.get_payment_status_display }}</span></td>
+            <td>{{ order.total }} Toman</td>
+            <td>
+              <a href="{% url 'orders:detail' order.id %}" class="btn btn-sm btn-outline-primary">{% translate "View order" %}</a>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="app-card empty-state">{% translate "No orders yet." %}</div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

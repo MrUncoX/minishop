@@ -1,0 +1,18 @@
+{% extends 'dashboard/base.html' %}
+{% load i18n %}
+
+{% block title %}{% if category %}{% translate "Edit category" %}{% else %}{% translate "Create category" %}{% endif %} | {% translate "minishop" %}{% endblock %}
+
+{% block content %}
+<h1 class="h3 mb-4 text-navy">{% if category %}{% translate "Edit category" %}{% else %}{% translate "Create category" %}{% endif %}</h1>
+<div class="card shadow-sm border-0">
+  <div class="card-body p-4">
+    <form method="post" class="dashboard-form">
+      {% csrf_token %}
+      {% include 'dashboard/_form.html' %}
+      <button type="submit" class="btn btn-primary">{% translate "Save" %}</button>
+      <a href="{% url 'dashboard:category_list' %}" class="btn btn-outline-secondary">{% translate "Cancel" %}</a>
+    </form>
+  </div>
+</div>
+{% endblock %}

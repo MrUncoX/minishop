@@ -1,0 +1,87 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{% translate "Cart" %} | {% translate "minishop" %}{% endblock %}
+
+{% block extra_css %}<link href="{% static 'cart/css/cart.css' %}" rel="stylesheet">{% endblock %}
+
+{% block content %}
+<div class="row">
+  <div class="col-12">
+    <h1 class="h3 mb-4 page-title">{% translate "Cart" %}</h1>
+
+    {% if adjusted %}
+    <div class="alert alert-warning">{% translate "Some items were adjusted or removed because they are no longer available." %}</div>
+    {% endif %}
+
+    {% if items %}
+    <div class="table-responsive">
+      <table class="table align-middle cart-table">
+        <thead>
+          <tr>
+            <th>{% translate "Product" %}</th>
+            <th>{% translate "Unit price" %}</th>
+            <th>{% translate "Quantity" %}</th>
+            <th>{% translate "Line total" %}</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for item in items %}
+          <tr>
+            <td>
+              <div class="d-flex align-items-center gap-3">
+                {% if item.product.image %}
+                <img src="{{ item.product.image.url }}" class="cart-thumb" alt="{{ item.product.get_name }}">
+                {% endif %}
+                <a href="{{ item.product.get_absolute_url }}" class="text-navy">{{ item.product.get_name }}</a>
+              </div>
+            </td>
+            <td>{{ item.unit_price }} Toman</td>
+            <td>
+              <form method="post" action="{% url 'cart:update' item.product.id %}" class="d-flex gap-2 align-items-center">
+                {% csrf_token %}
+                <input type="number" name="quantity" value="{{ item.quantity }}" min="1" max="{{ item.product.stock }}" class="form-control form-control-sm cart-quantity" aria-label="{% translate 'Quantity' %}">
+                <button type="submit" class="btn btn-sm btn-outline-primary">{% translate "Update" %}</button>
+              </form>
+            </td>
+            <td class="fw-bold">{{ item.line_total }} Toman</td>
+            <td>
+              <form method="post" action="{% url 'cart:remove' item.product.id %}">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-sm btn-outline-danger">{% translate "Remove" %}</button>
+              </form>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="row justify-content-end">
+      <div class="col-md-5">
+        <div class="app-card">
+          <div class="card-body">
+            <p class="d-flex justify-content-between mb-2"><span>{% translate "Subtotal" %}</span><span>{{ subtotal }} Toman</span></p>
+            <p class="d-flex justify-content-between mb-3 fw-bold"><span>{% translate "Total" %}</span><span>{{ total }} Toman</span></p>
+            <div class="d-grid gap-2">
+              <a href="{% url 'orders:checkout' %}" class="btn btn-primary">{% translate "Checkout" %}</a>
+              <a href="{% url 'products:list' %}" class="btn btn-outline-primary">{% translate "Continue shopping" %}</a>
+              <form method="post" action="{% url 'cart:clear' %}">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-outline-danger w-100">{% translate "Clear cart" %}</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    {% else %}
+    <div class="app-card empty-state">
+        <h2 class="h4 text-navy">{% translate "Your cart is empty." %}</h2>
+        <a href="{% url 'products:list' %}" class="btn btn-primary mt-3">{% translate "Continue shopping" %}</a>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

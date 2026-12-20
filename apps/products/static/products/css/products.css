@@ -1,0 +1,30 @@
+.product-card {
+  border-color: var(--minishop-border);
+}
+
+.product-card:hover {
+  border-color: var(--minishop-blue);
+}
+
+.product-card .card-title a {
+  text-decoration: none;
+}
+
+.product-image {
+  height: 180px;
+  object-fit: cover;
+  background-color: var(--minishop-bg);
+}
+
+.product-detail-image {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: var(--minishop-radius);
+}
+
+@media (max-width: 575.98px) {
+  .product-image {
+    height: 150px;
+  }
+}

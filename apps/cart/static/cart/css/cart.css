@@ -1,0 +1,19 @@
+.cart-table td,
+.cart-table th {
+  vertical-align: middle;
+}
+
+.cart-thumb {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: var(--minishop-radius);
+}
+
+.cart-quantity {
+  width: 85px;
+}
+
+.cart-actions form {
+  margin-bottom: .25rem;
+}

@@ -1,0 +1,96 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{% translate "Products" %} | {% translate "minishop" %}{% endblock %}
+
+{% block extra_css %}<link href="{% static 'products/css/products.css' %}" rel="stylesheet">{% endblock %}
+
+{% block content %}
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+  <h1 class="h3 page-title mb-0">{% translate "Products" %}</h1>
+  <a href="{% url 'categories:list' %}" class="btn btn-outline-primary btn-sm">{% translate "Browse categories" %}</a>
+</div>
+
+<form method="get" class="product-filter row g-2 mb-4">
+  <div class="col-12 col-md-4">
+    <label class="visually-hidden" for="product-search">{% translate "Search products" %}</label>
+    <input id="product-search" type="search" name="q" value="{{ query }}" class="form-control" placeholder="{% translate 'Search products' %}">
+  </div>
+  <div class="col-12 col-md-3">
+    <label class="visually-hidden" for="product-category">{% translate "Category" %}</label>
+    <select id="product-category" name="category" class="form-select">
+      <option value="">{% translate "All categories" %}</option>
+      {% for category in categories %}
+      <option value="{{ category.slug }}" {% if category.slug == category_slug %}selected{% endif %}>{{ category.get_name }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="col-12 col-md-3">
+    <label class="visually-hidden" for="product-brand">{% translate "Brand" %}</label>
+    <select id="product-brand" name="brand" class="form-select">
+      <option value="">{% translate "All brands" %}</option>
+      {% for brand in brands %}
+      <option value="{{ brand.slug }}" {% if brand.slug == brand_slug %}selected{% endif %}>{{ brand.get_name }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="col-12 col-md-2">
+    <button type="submit" class="btn btn-primary w-100">{% translate "Search" %}</button>
+  </div>
+</form>
+
+{% if products %}
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+  {% for product in products %}
+  <div class="col">
+    <div class="card h-100 app-card product-card">
+      {% if product.image %}
+      <img src="{{ product.image.url }}" class="card-img-top product-image" alt="{{ product.get_name }}">
+      {% else %}
+      <div class="image-placeholder">{% translate "No image available" %}</div>
+      {% endif %}
+      <div class="card-body d-flex flex-column">
+        <h2 class="h5 card-title mb-1">
+          <a href="{{ product.get_absolute_url }}" class="text-navy text-decoration-none">{{ product.get_name }}</a>
+        </h2>
+        <p class="small text-muted mb-2">
+          {{ product.category.get_name }}{% if product.brand %} / {{ product.brand.get_name }}{% endif %}
+        </p>
+        <p class="price-main mb-1">{{ product.price }} Toman</p>
+        {% if product.discount %}
+        <p class="price-discount small mb-1">{{ product.discounted_price }} Toman ({{ product.discount }}%)</p>
+        {% endif %}
+        <p class="small mb-3">
+          {% if product.is_in_stock %}
+          <span class="stock-ok">{% translate "In stock" %}: {{ product.stock }}</span>
+          {% else %}
+          <span class="stock-out">{% translate "Out of stock" %}</span>
+          {% endif %}
+        </p>
+        {% if product.is_in_stock %}
+        <form method="post" action="{% url 'cart:add' product.id %}" class="mt-auto">
+          {% csrf_token %}
+          <button type="submit" class="btn btn-sm btn-primary w-100">{% translate "Add to cart" %}</button>
+        </form>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+<nav class="pagination-nav" aria-label="{% translate 'Pagination' %}">
+  {% if products.has_previous %}
+  <a href="?{% if filter_params %}{{ filter_params }}&amp;{% endif %}page={{ products.previous_page_number }}" class="btn btn-outline-primary">{% translate "Previous" %}</a>
+  {% else %}<span></span>{% endif %}
+  <span class="text-muted small align-self-center">{{ products.number }} / {{ products.paginator.num_pages }}</span>
+  {% if products.has_next %}
+  <a href="?{% if filter_params %}{{ filter_params }}&amp;{% endif %}page={{ products.next_page_number }}" class="btn btn-outline-primary">{% translate "Next" %}</a>
+  {% else %}<span></span>{% endif %}
+</nav>
+{% else %}
+<div class="app-card empty-state">
+  <p class="mb-3">{% translate "No products found." %}</p>
+  <a href="{% url 'categories:list' %}" class="btn btn-outline-primary">{% translate "Browse categories" %}</a>
+</div>
+{% endif %}
+{% endblock %}

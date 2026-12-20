@@ -1,0 +1,64 @@
+{% extends 'dashboard/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Orders" %} | {% translate "minishop" %}{% endblock %}
+
+{% block content %}
+<h1 class="h3 mb-4 text-navy">{% translate "Orders" %}</h1>
+<form method="get" class="row g-2 mb-4 dashboard-form">
+  <div class="col-md-4">
+    <input type="search" name="q" value="{{ query }}" class="form-control" placeholder="{% translate 'Search' %}">
+  </div>
+  <div class="col-md-3">
+    <select name="status" class="form-select">
+      <option value="">{% translate "All statuses" %}</option>
+      {% for value, label in status_choices %}
+      <option value="{{ value }}" {% if value == status %}selected{% endif %}>{{ label }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="col-md-3">
+    <select name="payment_status" class="form-select">
+      <option value="">{% translate "All payment statuses" %}</option>
+      {% for value, label in payment_choices %}
+      <option value="{{ value }}" {% if value == payment_status %}selected{% endif %}>{{ label }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="col-md-2"><button type="submit" class="btn btn-outline-primary">{% translate "Search" %}</button></div>
+</form>
+{% if orders %}
+<div class="table-responsive">
+  <table class="table align-middle dashboard-table">
+    <thead><tr>
+      <th>{% translate "Order number" %}</th>
+      <th>{% translate "Customer" %}</th>
+      <th>{% translate "Date" %}</th>
+      <th>{% translate "Status" %}</th>
+      <th>{% translate "Payment status" %}</th>
+      <th>{% translate "Total" %}</th>
+      <th>{% translate "Actions" %}</th>
+    </tr></thead>
+    <tbody>
+      {% for order in orders %}
+      <tr>
+        <td>{{ order.order_number }}</td>
+        <td>{{ order.first_name }} {{ order.last_name }}</td>
+        <td>{{ order.created_at|date:"Y-m-d H:i" }}</td>
+        <td><span class="badge badge-status-{{ order.status }}">{{ order.get_status_display }}</span></td>
+        <td><span class="badge badge-status-{{ order.payment_status }}">{{ order.get_payment_status_display }}</span></td>
+        <td>{{ order.total }} Toman</td>
+        <td><a href="{% url 'dashboard:order_detail' order.id %}" class="btn btn-sm btn-outline-primary">{% translate "View order" %}</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+<nav class="d-flex justify-content-between">
+  {% if orders.has_previous %}<a href="?page={{ orders.previous_page_number }}" class="btn btn-outline-primary">{% translate "Previous" %}</a>{% else %}<span></span>{% endif %}
+  {% if orders.has_next %}<a href="?page={{ orders.next_page_number }}" class="btn btn-outline-primary">{% translate "Next" %}</a>{% endif %}
+</nav>
+{% else %}
+<div class="alert alert-info">{% translate "No orders found." %}</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{{ product.get_name }} | {% translate "Products" %}{% endblock %}
+
+{% block extra_css %}<link href="{% static 'products/css/products.css' %}" rel="stylesheet">{% endblock %}
+
+{% block content %}
+<nav aria-label="breadcrumb" class="mb-3">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="{% url 'products:list' %}">{% translate "Products" %}</a></li>
+    <li class="breadcrumb-item active" aria-current="page">{{ product.get_name }}</li>
+  </ol>
+</nav>
+<div class="row g-4">
+  <div class="col-12 col-lg-5">
+    {% if product.image %}
+    <img src="{{ product.image.url }}" class="product-detail-image w-100" alt="{{ product.get_name }}">
+    {% else %}
+    <div class="image-placeholder rounded border">{% translate "No image available" %}</div>
+    {% endif %}
+  </div>
+  <div class="col-12 col-lg-7">
+    <div class="app-card p-4 h-100">
+      <h1 class="h3 page-title mb-2">{{ product.get_name }}</h1>
+      <p class="small text-muted mb-3">
+        <a href="{% url 'products:list' %}?category={{ product.category.slug }}" class="text-decoration-none">{{ product.category.get_name }}</a>
+        {% if product.brand %} / {{ product.brand.get_name }}{% endif %}
+      </p>
+      <p class="text-muted">{{ product.get_description }}</p>
+      <p class="price-main mb-1">{% translate "Price" %}: {{ product.price }} Toman</p>
+      {% if product.discount %}
+      <p class="price-discount mb-1">{% translate "Discounted price" %}: {{ product.discounted_price }} Toman ({{ product.discount }}%)</p>
+      {% endif %}
+      <p class="small mb-3">
+        {% if product.is_in_stock %}
+        <span class="status-badge status-active">{% translate "In stock" %}: {{ product.stock }}</span>
+        {% else %}
+        <span class="status-badge status-inactive">{% translate "Out of stock" %}</span>
+        {% endif %}
+      </p>
+      {% if product.is_in_stock %}
+      <form method="post" action="{% url 'cart:add' product.id %}" class="mb-3">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-primary">{% translate "Add to cart" %}</button>
+      </form>
+      {% endif %}
+      <a href="{% url 'products:list' %}" class="btn btn-outline-primary">{% translate "Back to products" %}</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

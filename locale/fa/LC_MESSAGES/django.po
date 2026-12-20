@@ -1,0 +1,1069 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: minishop 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 19:38+0330\n"
+"PO-Revision-Date: 2026-11-22 00:00+0000\n"
+"Last-Translator: minishop\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: .\accounts\dashboard_views.py:34
+msgid "Superuser accounts cannot be modified here."
+msgstr "حساب های ابرکاربر در اینجا قابل تغییر نیستند."
+
+#: .\accounts\dashboard_views.py:36
+msgid "You cannot deactivate your own account."
+msgstr "نمیتوانید حساب خود را غیرفعال کنید."
+
+#: .\accounts\dashboard_views.py:40
+msgid "User status changed."
+msgstr "وضعیت کاربر تغییر یافت."
+
+#: .\accounts\forms.py:8
+#: .\accounts\templates\accounts\dashboard\user_list.html:20
+#: .\accounts\templates\accounts\profile.html:17
+msgid "Email"
+msgstr "ایمیل"
+
+#: .\accounts\forms.py:17
+msgid "A user with this email already exists."
+msgstr "کاربری با این ایمیل از قبل وجود دارد."
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:3
+#: .\categories\templates\categories\dashboard\category_list.html:3
+#: .\products\templates\products\dashboard\brand_list.html:3
+#: .\products\templates\products\dashboard\product_list.html:3
+msgid "Are you sure?"
+msgstr "آیا مطمئن هستید؟"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:5
+#: .\accounts\templates\accounts\dashboard\user_list.html:8
+#: .\templates\dashboard\base.html:37
+msgid "Users"
+msgstr "کاربران"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:5
+#: .\accounts\templates\accounts\login.html:4
+#: .\accounts\templates\accounts\profile.html:4
+#: .\accounts\templates\accounts\register.html:4
+#: .\cart\templates\cart\cart_detail.html:4
+#: .\categories\templates\categories\category_list.html:4
+#: .\categories\templates\categories\dashboard\category_form.html:4
+#: .\categories\templates\categories\dashboard\category_list.html:5
+#: .\orders\templates\orders\checkout.html:4
+#: .\orders\templates\orders\dashboard\order_detail.html:4
+#: .\orders\templates\orders\dashboard\order_list.html:4
+#: .\orders\templates\orders\dashboard\report.html:4
+#: .\orders\templates\orders\order_detail.html:4
+#: .\orders\templates\orders\order_history.html:4
+#: .\orders\templates\orders\payment_result.html:4
+#: .\products\templates\products\dashboard\brand_form.html:4
+#: .\products\templates\products\dashboard\brand_list.html:5
+#: .\products\templates\products\dashboard\product_form.html:4
+#: .\products\templates\products\dashboard\product_list.html:5
+#: .\products\templates\products\product_list.html:4 .\templates\base.html:8
+#: .\templates\base.html:21 .\templates\dashboard\base.html:8
+#: .\templates\dashboard\base.html:20 .\templates\dashboard\base.html:31
+#: .\templates\dashboard\home.html:4
+msgid "minishop"
+msgstr "مینی شاپ"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:11
+#: .\accounts\templates\accounts\dashboard\user_list.html:13
+#: .\orders\templates\orders\dashboard\order_list.html:10
+#: .\orders\templates\orders\dashboard\order_list.html:28
+#: .\products\templates\products\dashboard\product_list.html:40
+#: .\products\templates\products\product_list.html:38
+msgid "Search"
+msgstr "جستجو"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:19
+#: .\accounts\templates\accounts\profile.html:15
+msgid "Username"
+msgstr "نام کاربری"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:21
+msgid "Date joined"
+msgstr "تاریخ عضویت"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:22
+#: .\categories\templates\categories\dashboard\category_list.html:18
+#: .\orders\dashboard_forms.py:8 .\orders\models.py:52
+#: .\orders\templates\orders\dashboard\order_list.html:37
+#: .\orders\templates\orders\order_history.html:19
+#: .\products\templates\products\dashboard\brand_list.html:18
+#: .\products\templates\products\dashboard\product_list.html:52
+#: .\templates\dashboard\home.html:73
+msgid "Status"
+msgstr "وضعیت"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:23
+#: .\accounts\templates\accounts\dashboard\user_list.html:38
+msgid "Staff"
+msgstr "کارمند"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:24
+#: .\categories\templates\categories\dashboard\category_list.html:19
+#: .\orders\templates\orders\dashboard\order_list.html:40
+#: .\products\templates\products\dashboard\brand_list.html:19
+#: .\products\templates\products\dashboard\product_list.html:53
+msgid "Actions"
+msgstr "اقدامات"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:33
+#: .\categories\models.py:12
+#: .\categories\templates\categories\dashboard\category_list.html:27
+#: .\products\models.py:18 .\products\models.py:81
+#: .\products\templates\products\dashboard\brand_list.html:27
+#: .\products\templates\products\dashboard\product_list.html:36
+#: .\products\templates\products\dashboard\product_list.html:64
+msgid "Active"
+msgstr "فعال"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:34
+#: .\categories\templates\categories\dashboard\category_list.html:28
+#: .\products\templates\products\dashboard\brand_list.html:28
+#: .\products\templates\products\dashboard\product_list.html:37
+#: .\products\templates\products\dashboard\product_list.html:65
+msgid "Inactive"
+msgstr "غیرفعال"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:37
+msgid "Superuser"
+msgstr "ابرکاربر"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:47
+#: .\categories\templates\categories\dashboard\category_list.html:34
+#: .\products\templates\products\dashboard\brand_list.html:34
+#: .\products\templates\products\dashboard\product_list.html:71
+msgid "Deactivate"
+msgstr "غیرفعال کردن"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:47
+#: .\categories\templates\categories\dashboard\category_list.html:34
+#: .\products\templates\products\dashboard\brand_list.html:34
+#: .\products\templates\products\dashboard\product_list.html:71
+msgid "Activate"
+msgstr "فعال کردن"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:57
+#: .\orders\templates\orders\dashboard\order_list.html:58
+#: .\products\templates\products\dashboard\product_list.html:87
+#: .\products\templates\products\product_list.html:83
+msgid "Previous"
+msgstr "قبلی"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:58
+#: .\orders\templates\orders\dashboard\order_list.html:59
+#: .\products\templates\products\dashboard\product_list.html:90
+#: .\products\templates\products\product_list.html:87
+msgid "Next"
+msgstr "بعدی"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:61
+msgid "No users found."
+msgstr "هیچ کاربری یافت نشد."
+
+#: .\accounts\templates\accounts\login.html:4
+#: .\accounts\templates\accounts\login.html:18
+msgid "Log in"
+msgstr "وارد شوید"
+
+#: .\accounts\templates\accounts\login.html:13
+msgid "Welcome back"
+msgstr "خوش آمدید"
+
+#: .\accounts\templates\accounts\login.html:21
+msgid "Don't have an account?"
+msgstr "حساب ندارید؟"
+
+#: .\accounts\templates\accounts\login.html:21 .\templates\base.html:57
+msgid "Register"
+msgstr "ثبت نام"
+
+#: .\accounts\templates\accounts\profile.html:4
+#: .\accounts\templates\accounts\profile.html:13
+msgid "Account profile"
+msgstr "پروفایل حساب"
+
+#: .\accounts\templates\accounts\profile.html:19
+msgid "Member since"
+msgstr "تاریخ عضویت"
+
+#: .\accounts\templates\accounts\register.html:4
+#: .\accounts\templates\accounts\register.html:18
+msgid "Sign up"
+msgstr "ثبت نام"
+
+#: .\accounts\templates\accounts\register.html:13
+msgid "Create your account"
+msgstr "حساب خود را ایجاد کنید"
+
+#: .\accounts\templates\accounts\register.html:17
+msgid "Use at least 8 characters with letters and numbers."
+msgstr "حداقل ۸ کاراکتر شامل حروف و اعداد استفاده کنید."
+
+#: .\accounts\templates\accounts\register.html:21
+msgid "Already have an account?"
+msgstr "از قبل حساب دارید؟"
+
+#: .\accounts\templates\accounts\register.html:21 .\templates\base.html:54
+msgid "Login"
+msgstr "ورود"
+
+#: .\accounts\views.py:19
+msgid "Registration successful. Please log in."
+msgstr "ثبت نام با موفقیت انجام شد. لطفاً وارد شوید."
+
+#: .\accounts\views.py:35
+msgid "You have been logged out."
+msgstr "شما خارج شدید."
+
+#: .\cart\templates\cart\cart_detail.html:4
+#: .\cart\templates\cart\cart_detail.html:11 .\templates\base.html:34
+msgid "Cart"
+msgstr "سبد خرید"
+
+#: .\cart\templates\cart\cart_detail.html:14
+msgid ""
+"Some items were adjusted or removed because they are no longer available."
+msgstr "برخی اقلام تنظیم یا حذف شدند زیرا دیگر در دسترس نیستند."
+
+#: .\cart\templates\cart\cart_detail.html:22 .\orders\models.py:90
+#: .\orders\templates\orders\checkout.html:36
+#: .\orders\templates\orders\dashboard\order_detail.html:20
+#: .\orders\templates\orders\dashboard\report.html:58
+#: .\orders\templates\orders\order_detail.html:19 .\products\models.py:86
+#: .\products\templates\products\dashboard\product_list.html:47
+msgid "Product"
+msgstr "محصول"
+
+#: .\cart\templates\cart\cart_detail.html:23 .\orders\models.py:96
+#: .\orders\templates\orders\dashboard\order_detail.html:21
+#: .\orders\templates\orders\order_detail.html:20
+msgid "Unit price"
+msgstr "قیمت واحد"
+
+#: .\cart\templates\cart\cart_detail.html:24
+#: .\cart\templates\cart\cart_detail.html:44 .\orders\models.py:97
+#: .\orders\templates\orders\checkout.html:37
+#: .\orders\templates\orders\dashboard\order_detail.html:22
+#: .\orders\templates\orders\order_detail.html:21
+msgid "Quantity"
+msgstr "تعداد"
+
+#: .\cart\templates\cart\cart_detail.html:25 .\orders\models.py:98
+#: .\orders\templates\orders\checkout.html:38
+#: .\orders\templates\orders\dashboard\order_detail.html:23
+#: .\orders\templates\orders\order_detail.html:22
+msgid "Line total"
+msgstr "جمع ردیف"
+
+#: .\cart\templates\cart\cart_detail.html:45
+msgid "Update"
+msgstr "به روزرسانی"
+
+#: .\cart\templates\cart\cart_detail.html:52
+msgid "Remove"
+msgstr "حذف"
+
+#: .\cart\templates\cart\cart_detail.html:65 .\orders\models.py:49
+#: .\orders\templates\orders\checkout.html:51
+#: .\orders\templates\orders\dashboard\order_detail.html:37
+#: .\orders\templates\orders\order_detail.html:37
+msgid "Subtotal"
+msgstr "جمع کل"
+
+#: .\cart\templates\cart\cart_detail.html:66 .\orders\models.py:50
+#: .\orders\templates\orders\checkout.html:52
+#: .\orders\templates\orders\dashboard\order_detail.html:38
+#: .\orders\templates\orders\dashboard\order_list.html:39
+#: .\orders\templates\orders\order_detail.html:38
+#: .\orders\templates\orders\order_history.html:21
+#: .\templates\dashboard\home.html:75
+msgid "Total"
+msgstr "مجموع"
+
+#: .\cart\templates\cart\cart_detail.html:68
+#: .\orders\templates\orders\checkout.html:4
+msgid "Checkout"
+msgstr "پرداخت"
+
+#: .\cart\templates\cart\cart_detail.html:69
+#: .\cart\templates\cart\cart_detail.html:82
+msgid "Continue shopping"
+msgstr "ادامه خرید"
+
+#: .\cart\templates\cart\cart_detail.html:72
+msgid "Clear cart"
+msgstr "خالی کردن سبد"
+
+#: .\cart\templates\cart\cart_detail.html:81 .\orders\services.py:15
+#: .\orders\views.py:18
+msgid "Your cart is empty."
+msgstr "سبد خرید شما خالی است."
+
+#: .\cart\views.py:25 .\cart\views.py:39
+msgid "This product is not available."
+msgstr "این محصول در دسترس نیست."
+
+#: .\cart\views.py:27
+msgid "This product is out of stock."
+msgstr "این محصول ناموجود است."
+
+#: .\cart\views.py:30
+msgid "Product added to cart."
+msgstr "محصول به سبد خرید اضافه شد."
+
+#: .\cart\views.py:46
+msgid "Quantity must be a positive number."
+msgstr "تعداد باید یک عدد مثبت باشد."
+
+#: .\cart\views.py:49
+msgid "Quantity cannot exceed available stock."
+msgstr "تعداد نمیتواند بیشتر از موجودی باشد."
+
+#: .\cart\views.py:52
+msgid "Cart updated."
+msgstr "سبد خرید به روزرسانی شد."
+
+#: .\cart\views.py:59
+msgid "Product removed from cart."
+msgstr "محصول از سبد خرید حذف شد."
+
+#: .\cart\views.py:66
+msgid "Cart cleared."
+msgstr "سبد خرید خالی شد."
+
+#: .\categories\dashboard_views.py:28
+msgid "Category saved."
+msgstr "دسته بندی ذخیره شد."
+
+#: .\categories\dashboard_views.py:45
+msgid "Category status changed."
+msgstr "وضعیت دسته بندی تغییر یافت."
+
+#: .\categories\models.py:7 .\products\models.py:15 .\products\models.py:37
+msgid "Name (Persian)"
+msgstr "نام (فارسی)"
+
+#: .\categories\models.py:8 .\products\models.py:16 .\products\models.py:38
+msgid "Name (English)"
+msgstr "نام (انگلیسی)"
+
+#: .\categories\models.py:9
+#: .\categories\templates\categories\dashboard\category_list.html:17
+#: .\products\models.py:17 .\products\models.py:39
+#: .\products\templates\products\dashboard\brand_list.html:17
+msgid "Slug"
+msgstr "اسلاگ"
+
+#: .\categories\models.py:10 .\products\models.py:40
+msgid "Description (Persian)"
+msgstr "توضیحات (فارسی)"
+
+#: .\categories\models.py:11 .\products\models.py:41
+msgid "Description (English)"
+msgstr "توضیحات (انگلیسی)"
+
+#: .\categories\models.py:13 .\orders\models.py:63 .\products\models.py:19
+#: .\products\models.py:82
+msgid "Created at"
+msgstr "تاریخ ایجاد"
+
+#: .\categories\models.py:14 .\orders\models.py:64 .\products\models.py:20
+#: .\products\models.py:83
+msgid "Updated at"
+msgstr "تاریخ به روزرسانی"
+
+#: .\categories\models.py:17 .\products\models.py:52
+#: .\products\templates\products\dashboard\product_list.html:48
+#: .\products\templates\products\product_list.html:20
+msgid "Category"
+msgstr "دسته بندی"
+
+#: .\categories\models.py:18
+#: .\categories\templates\categories\category_detail.html:4
+#: .\categories\templates\categories\category_detail.html:13
+#: .\categories\templates\categories\category_list.html:4
+#: .\categories\templates\categories\category_list.html:11
+#: .\categories\templates\categories\dashboard\category_list.html:5
+#: .\categories\templates\categories\dashboard\category_list.html:9
+#: .\templates\base.html:37 .\templates\dashboard\base.html:35
+msgid "Categories"
+msgstr "دسته بندی ها"
+
+#: .\categories\templates\categories\category_detail.html:23
+msgid "View products in this category"
+msgstr "مشاهده محصولات این دسته بندی"
+
+#: .\categories\templates\categories\category_detail.html:24
+msgid "Back to categories"
+msgstr "بازگشت به دسته بندی ها"
+
+#: .\categories\templates\categories\category_list.html:30
+msgid "No active categories are available."
+msgstr "هیچ دسته بندی فعالی موجود نیست."
+
+#: .\categories\templates\categories\dashboard\category_form.html:4
+#: .\categories\templates\categories\dashboard\category_form.html:7
+msgid "Edit category"
+msgstr "ویرایش دسته بندی"
+
+#: .\categories\templates\categories\dashboard\category_form.html:4
+#: .\categories\templates\categories\dashboard\category_form.html:7
+msgid "Create category"
+msgstr "ایجاد دسته بندی"
+
+#: .\categories\templates\categories\dashboard\category_form.html:13
+#: .\orders\templates\orders\dashboard\order_detail.html:59
+#: .\products\templates\products\dashboard\brand_form.html:13
+#: .\products\templates\products\dashboard\product_form.html:13
+msgid "Save"
+msgstr "ذخیره"
+
+#: .\categories\templates\categories\dashboard\category_form.html:14
+#: .\products\templates\products\dashboard\brand_form.html:14
+#: .\products\templates\products\dashboard\product_form.html:14
+msgid "Cancel"
+msgstr "لغو"
+
+#: .\categories\templates\categories\dashboard\category_list.html:10
+msgid "Add category"
+msgstr "افزودن دسته بندی"
+
+#: .\categories\templates\categories\dashboard\category_list.html:16
+#: .\products\templates\products\dashboard\brand_list.html:16
+msgid "Name"
+msgstr "نام"
+
+#: .\categories\templates\categories\dashboard\category_list.html:31
+#: .\products\templates\products\dashboard\brand_list.html:31
+#: .\products\templates\products\dashboard\product_list.html:68
+msgid "Edit"
+msgstr "ویرایش"
+
+#: .\categories\templates\categories\dashboard\category_list.html:43
+msgid "No categories found."
+msgstr "هیچ دسته بندی یافت نشد."
+
+#: .\config\settings.py:122
+msgid "Persian"
+msgstr "فارسی"
+
+#: .\config\settings.py:123
+msgid "English"
+msgstr "انگلیسی"
+
+#: .\orders\dashboard_views.py:69
+msgid "Order status changed."
+msgstr "وضعیت سفارش تغییر یافت."
+
+#: .\orders\dashboard_views.py:71
+msgid "Invalid order status."
+msgstr "وضعیت سفارش نامعتبر است."
+
+#: .\orders\forms.py:6 .\orders\models.py:42
+msgid "First name"
+msgstr "نام"
+
+#: .\orders\forms.py:7 .\orders\models.py:43
+msgid "Last name"
+msgstr "نام خانوادگی"
+
+#: .\orders\forms.py:8 .\orders\models.py:44
+msgid "Phone"
+msgstr "تلفن"
+
+#: .\orders\forms.py:9 .\orders\models.py:45
+msgid "Province"
+msgstr "استان"
+
+#: .\orders\forms.py:10 .\orders\models.py:46
+msgid "City"
+msgstr "شهر"
+
+#: .\orders\forms.py:12 .\orders\models.py:47
+msgid "Full address"
+msgstr "آدرس کامل"
+
+#: .\orders\forms.py:15 .\orders\models.py:48
+msgid "Postal code"
+msgstr "کد پستی"
+
+#: .\orders\models.py:16 .\orders\models.py:24
+msgid "Pending"
+msgstr "در انتظار"
+
+#: .\orders\models.py:17
+msgid "Confirmed"
+msgstr "تایید شده"
+
+#: .\orders\models.py:18
+msgid "Shipped"
+msgstr "ارسال شده"
+
+#: .\orders\models.py:19
+msgid "Delivered"
+msgstr "تحویل شده"
+
+#: .\orders\models.py:20
+msgid "Cancelled"
+msgstr "لغو شده"
+
+#: .\orders\models.py:25
+msgid "Success"
+msgstr "موفق"
+
+#: .\orders\models.py:26
+msgid "Failed"
+msgstr "ناموفق"
+
+#: .\orders\models.py:32
+msgid "User"
+msgstr "کاربر"
+
+#: .\orders\models.py:37 .\orders\templates\orders\dashboard\order_list.html:34
+#: .\orders\templates\orders\order_history.html:17
+#: .\orders\templates\orders\payment_result.html:21
+#: .\templates\dashboard\home.html:71
+msgid "Order number"
+msgstr "شماره سفارش"
+
+#: .\orders\models.py:58
+#: .\orders\templates\orders\dashboard\order_detail.html:53
+#: .\orders\templates\orders\dashboard\order_list.html:38
+#: .\orders\templates\orders\order_detail.html:53
+#: .\orders\templates\orders\order_history.html:20
+#: .\orders\templates\orders\payment_result.html:23
+#: .\templates\dashboard\home.html:74
+msgid "Payment status"
+msgstr "وضعیت پرداخت"
+
+#: .\orders\models.py:67 .\orders\models.py:84
+msgid "Order"
+msgstr "سفارش"
+
+#: .\orders\models.py:68 .\orders\templates\orders\dashboard\order_list.html:4
+#: .\orders\templates\orders\dashboard\order_list.html:7
+#: .\orders\templates\orders\dashboard\report.html:35 .\templates\base.html:41
+#: .\templates\dashboard\base.html:38
+msgid "Orders"
+msgstr "سفارشات"
+
+#: .\orders\models.py:95
+msgid "Product name"
+msgstr "نام محصول"
+
+#: .\orders\models.py:101
+msgid "Order item"
+msgstr "قلم سفارش"
+
+#: .\orders\models.py:102
+msgid "Order items"
+msgstr "اقلام سفارش"
+
+#: .\orders\services.py:28
+msgid "Some products are no longer available."
+msgstr "برخی محصولات دیگر در دسترس نیستند."
+
+#: .\orders\services.py:62 .\orders\services.py:67 .\orders\services.py:87
+msgid "This order has already been processed."
+msgstr "این سفارش قبلاً پردازش شده است."
+
+#: .\orders\services.py:74
+msgid "Not enough stock to complete payment."
+msgstr "موجودی کافی برای تکمیل پرداخت وجود ندارد."
+
+#: .\orders\services.py:82 .\orders\templates\orders\payment_result.html:15
+msgid "Payment successful. Your order is confirmed."
+msgstr "پرداخت با موفقیت انجام شد. سفارش شما تایید شد."
+
+#: .\orders\services.py:90 .\orders\templates\orders\payment_result.html:17
+msgid "Payment failed. The order details remain available."
+msgstr "پرداخت ناموفق بود. جزئیات سفارش در دسترس است."
+
+#: .\orders\services.py:91
+msgid "Invalid payment outcome."
+msgstr "نتیجه پرداخت نامعتبر است."
+
+#: .\orders\templates\orders\checkout.html:13
+#: .\orders\templates\orders\dashboard\order_detail.html:45
+#: .\orders\templates\orders\order_detail.html:45
+msgid "Shipping address"
+msgstr "آدرس ارسال"
+
+#: .\orders\templates\orders\checkout.html:24
+msgid "Place order"
+msgstr "ثبت سفارش"
+
+#: .\orders\templates\orders\checkout.html:32
+msgid "Order summary"
+msgstr "خلاصه سفارش"
+
+#: .\orders\templates\orders\checkout.html:53
+#: .\orders\templates\orders\order_detail.html:55
+msgid ""
+"This is a simulated payment. No real payment is processed and no financial "
+"data is collected."
+msgstr ""
+"این یک پرداخت شبیه سازی شده است. هیچ پرداخت واقعی انجام نمیشود و هیچ اطلاعات "
+"مالی جمع آوری نمیشود."
+
+#: .\orders\templates\orders\dashboard\order_detail.html:4
+#: .\orders\templates\orders\dashboard\order_detail.html:8
+#: .\orders\templates\orders\order_detail.html:4
+#: .\orders\templates\orders\order_detail.html:13
+msgid "Order details"
+msgstr "جزئیات سفارش"
+
+#: .\orders\templates\orders\dashboard\order_detail.html:9
+#: .\orders\templates\orders\order_detail.html:73
+#: .\orders\templates\orders\payment_result.html:26
+msgid "Back to orders"
+msgstr "بازگشت به سفارشات"
+
+#: .\orders\templates\orders\dashboard\order_detail.html:15
+#: .\orders\templates\orders\order_detail.html:14
+msgid "Items"
+msgstr "اقلام"
+
+#: .\orders\templates\orders\dashboard\order_detail.html:16
+msgid "Historical item data is read-only."
+msgstr "اطلاعات اقلام تاریخی فقط خواندنی هستند."
+
+#: .\orders\templates\orders\dashboard\order_detail.html:52
+#: .\orders\templates\orders\order_detail.html:52
+#: .\orders\templates\orders\payment_result.html:22
+msgid "Order status"
+msgstr "وضعیت سفارش"
+
+#: .\orders\templates\orders\dashboard\order_detail.html:55
+msgid "Update status"
+msgstr "به روزرسانی وضعیت"
+
+#: .\orders\templates\orders\dashboard\order_list.html:14
+#: .\products\templates\products\dashboard\product_list.html:35
+msgid "All statuses"
+msgstr "همه وضعیت ها"
+
+#: .\orders\templates\orders\dashboard\order_list.html:22
+msgid "All payment statuses"
+msgstr "همه وضعیت های پرداخت"
+
+#: .\orders\templates\orders\dashboard\order_list.html:35
+msgid "Customer"
+msgstr "مشتری"
+
+#: .\orders\templates\orders\dashboard\order_list.html:36
+#: .\orders\templates\orders\dashboard\report.html:34
+#: .\orders\templates\orders\order_history.html:18
+#: .\templates\dashboard\home.html:72
+msgid "Date"
+msgstr "تاریخ"
+
+#: .\orders\templates\orders\dashboard\order_list.html:51
+#: .\orders\templates\orders\order_history.html:34
+#: .\orders\templates\orders\payment_result.html:25
+#: .\templates\dashboard\home.html:86
+msgid "View order"
+msgstr "مشاهده سفارش"
+
+#: .\orders\templates\orders\dashboard\order_list.html:62
+msgid "No orders found."
+msgstr "هیچ سفارشی یافت نشد."
+
+#: .\orders\templates\orders\dashboard\report.html:4
+#: .\orders\templates\orders\dashboard\report.html:7
+msgid "Sales reports"
+msgstr "گزارشات فروش"
+
+#: .\orders\templates\orders\dashboard\report.html:11
+#: .\templates\dashboard\home.html:42
+msgid "Total orders"
+msgstr "تعداد کل سفارشات"
+
+#: .\orders\templates\orders\dashboard\report.html:17
+#: .\templates\dashboard\home.html:54
+msgid "Successful payments"
+msgstr "پرداخت های موفق"
+
+#: .\orders\templates\orders\dashboard\report.html:23
+#: .\templates\dashboard\home.html:60
+msgid "Total sales"
+msgstr "فروش کل"
+
+#: .\orders\templates\orders\dashboard\report.html:29
+msgid "Daily sales"
+msgstr "فروش روزانه"
+
+#: .\orders\templates\orders\dashboard\report.html:36
+msgid "Sales"
+msgstr "فروش"
+
+#: .\orders\templates\orders\dashboard\report.html:50
+msgid "No successful sales yet."
+msgstr "هنوز فروش موفقی وجود ندارد."
+
+#: .\orders\templates\orders\dashboard\report.html:53
+msgid "Best-selling products"
+msgstr "پرفروش ترین محصولات"
+
+#: .\orders\templates\orders\dashboard\report.html:59
+msgid "Quantity sold"
+msgstr "تعداد فروخته شده"
+
+#: .\orders\templates\orders\dashboard\report.html:60
+msgid "Revenue"
+msgstr "درآمد"
+
+#: .\orders\templates\orders\dashboard\report.html:74
+msgid "No sales data yet."
+msgstr "هنوز اطلاعات فروشی وجود ندارد."
+
+#: .\orders\templates\orders\order_detail.html:59
+msgid "Pay successfully"
+msgstr "پرداخت موفق"
+
+#: .\orders\templates\orders\order_detail.html:63
+msgid "Simulate failed payment"
+msgstr "شبیه سازی پرداخت ناموفق"
+
+#: .\orders\templates\orders\order_detail.html:66
+#: .\orders\templates\orders\payment_result.html:4
+#: .\orders\templates\orders\payment_result.html:13
+msgid "Payment result"
+msgstr "نتیجه پرداخت"
+
+#: .\orders\templates\orders\order_history.html:4
+#: .\orders\templates\orders\order_history.html:11
+msgid "Order history"
+msgstr "تاریخچه سفارشات"
+
+#: .\orders\templates\orders\order_history.html:42
+#: .\templates\dashboard\home.html:93
+msgid "No orders yet."
+msgstr "هنوز سفارشی وجود ندارد."
+
+#: .\orders\templates\orders\payment_result.html:19
+msgid "Payment is still pending."
+msgstr "پرداخت هنوز در انتظار است."
+
+#: .\orders\views.py:31
+msgid "Order created. Please complete the simulated payment."
+msgstr "سفارش ایجاد شد. لطفاً پرداخت شبیه سازی شده را تکمیل کنید."
+
+#: .\products\admin.py:14 .\products\admin.py:36
+msgid "Persian content"
+msgstr "محتوای فارسی"
+
+#: .\products\admin.py:15 .\products\admin.py:37
+msgid "English content"
+msgstr "محتوای انگلیسی"
+
+#: .\products\admin.py:16
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: .\products\admin.py:38
+msgid "Relations"
+msgstr "ارتباطات"
+
+#: .\products\admin.py:39
+msgid "Pricing and stock"
+msgstr "قیمت و موجودی"
+
+#: .\products\dashboard_forms.py:8
+#: .\products\templates\products\dashboard\product_list.html:76
+msgid "Remove image"
+msgstr "حذف تصویر"
+
+#: .\products\dashboard_views.py:65
+msgid "Product saved."
+msgstr "محصول ذخیره شد."
+
+#: .\products\dashboard_views.py:82
+msgid "Product status changed."
+msgstr "وضعیت محصول تغییر یافت."
+
+#: .\products\dashboard_views.py:94
+msgid "Product image removed."
+msgstr "تصویر محصول حذف شد."
+
+#: .\products\dashboard_views.py:114
+msgid "Brand saved."
+msgstr "برند ذخیره شد."
+
+#: .\products\dashboard_views.py:131
+msgid "Brand status changed."
+msgstr "وضعیت برند تغییر یافت."
+
+#: .\products\models.py:23 .\products\models.py:44
+#: .\products\templates\products\dashboard\product_list.html:49
+#: .\products\templates\products\product_list.html:29
+msgid "Brand"
+msgstr "برند"
+
+#: .\products\models.py:24
+#: .\products\templates\products\dashboard\brand_list.html:5
+#: .\products\templates\products\dashboard\brand_list.html:9
+#: .\templates\dashboard\base.html:36
+msgid "Brands"
+msgstr "برندها"
+
+#: .\products\models.py:57
+msgid "Image"
+msgstr "تصویر"
+
+#: .\products\models.py:70
+msgid "Price (Toman)"
+msgstr "قیمت (تومان)"
+
+#: .\products\models.py:76
+msgid "Discount (%)"
+msgstr "تخفیف (%)"
+
+#: .\products\models.py:80
+#: .\products\templates\products\dashboard\product_list.html:51
+msgid "Stock"
+msgstr "موجودی"
+
+#: .\products\models.py:87
+#: .\products\templates\products\dashboard\product_list.html:5
+#: .\products\templates\products\dashboard\product_list.html:9
+#: .\products\templates\products\product_detail.html:4
+#: .\products\templates\products\product_detail.html:11
+#: .\products\templates\products\product_list.html:4
+#: .\products\templates\products\product_list.html:10 .\templates\base.html:31
+#: .\templates\dashboard\base.html:34
+msgid "Products"
+msgstr "محصولات"
+
+#: .\products\templates\products\dashboard\brand_form.html:4
+#: .\products\templates\products\dashboard\brand_form.html:7
+msgid "Edit brand"
+msgstr "ویرایش برند"
+
+#: .\products\templates\products\dashboard\brand_form.html:4
+#: .\products\templates\products\dashboard\brand_form.html:7
+msgid "Create brand"
+msgstr "ایجاد برند"
+
+#: .\products\templates\products\dashboard\brand_list.html:10
+msgid "Add brand"
+msgstr "افزودن برند"
+
+#: .\products\templates\products\dashboard\brand_list.html:43
+msgid "No brands found."
+msgstr "هیچ برندی یافت نشد."
+
+#: .\products\templates\products\dashboard\product_form.html:4
+#: .\products\templates\products\dashboard\product_form.html:7
+msgid "Edit product"
+msgstr "ویرایش محصول"
+
+#: .\products\templates\products\dashboard\product_form.html:4
+#: .\products\templates\products\dashboard\product_form.html:7
+msgid "Create product"
+msgstr "ایجاد محصول"
+
+#: .\products\templates\products\dashboard\product_list.html:10
+msgid "Add product"
+msgstr "افزودن محصول"
+
+#: .\products\templates\products\dashboard\product_list.html:15
+#: .\products\templates\products\product_list.html:16
+#: .\products\templates\products\product_list.html:17
+msgid "Search products"
+msgstr "جستجوی محصولات"
+
+#: .\products\templates\products\dashboard\product_list.html:19
+#: .\products\templates\products\product_list.html:22
+msgid "All categories"
+msgstr "همه دسته بندی ها"
+
+#: .\products\templates\products\dashboard\product_list.html:27
+#: .\products\templates\products\product_list.html:31
+msgid "All brands"
+msgstr "همه برندها"
+
+#: .\products\templates\products\dashboard\product_list.html:50
+#: .\products\templates\products\product_detail.html:31
+msgid "Price"
+msgstr "قیمت"
+
+#: .\products\templates\products\dashboard\product_list.html:94
+#: .\products\templates\products\product_list.html:92
+msgid "No products found."
+msgstr "هیچ محصولی یافت نشد."
+
+#: .\products\templates\products\product_detail.html:20
+#: .\products\templates\products\product_list.html:50 .\templates\home.html:34
+msgid "No image available"
+msgstr "تصویری موجود نیست"
+
+#: .\products\templates\products\product_detail.html:33
+msgid "Discounted price"
+msgstr "قیمت تخفیف خورده"
+
+#: .\products\templates\products\product_detail.html:37
+#: .\products\templates\products\product_list.html:65
+msgid "In stock"
+msgstr "موجود است"
+
+#: .\products\templates\products\product_detail.html:39
+#: .\products\templates\products\product_list.html:67
+msgid "Out of stock"
+msgstr "ناموجود"
+
+#: .\products\templates\products\product_detail.html:45
+#: .\products\templates\products\product_list.html:73
+msgid "Add to cart"
+msgstr "اضافه به سبد خرید"
+
+#: .\products\templates\products\product_detail.html:48
+msgid "Back to products"
+msgstr "بازگشت به محصولات"
+
+#: .\products\templates\products\product_list.html:11
+#: .\products\templates\products\product_list.html:93 .\templates\home.html:16
+#: .\templates\home.html:56
+msgid "Browse categories"
+msgstr "مرور دسته بندی ها"
+
+#: .\products\templates\products\product_list.html:81
+msgid "Pagination"
+msgstr "صفحه بندی"
+
+#: .\products\validators.py:9
+msgid "Image file too large (maximum 5MB)."
+msgstr "فایل تصویر بسیار بزرگ است (حداکثر ۵ مگابایت)."
+
+#: .\templates\base.html:18
+msgid "Skip to content"
+msgstr "پرش به محتوا"
+
+#: .\templates\base.html:19
+msgid "Main navigation"
+msgstr "ناوبری اصلی"
+
+#: .\templates\base.html:22 .\templates\dashboard\base.html:21
+msgid "Menu"
+msgstr "منو"
+
+#: .\templates\base.html:28
+msgid "Home"
+msgstr "خانه"
+
+#: .\templates\base.html:44
+msgid "Profile"
+msgstr "پروفایل"
+
+#: .\templates\base.html:49 .\templates\dashboard\base.html:44
+msgid "Logout"
+msgstr "خروج"
+
+#: .\templates\base.html:64
+msgid "Language"
+msgstr "زبان"
+
+#: .\templates\base.html:72
+msgid "OK"
+msgstr "تایید"
+
+#: .\templates\base.html:84 .\templates\dashboard\base.html:54
+msgid "Close"
+msgstr "بستن"
+
+#: .\templates\base.html:93
+msgid "minishop - educational store"
+msgstr "فروشگاه آموزشی مینی شاپ"
+
+#: .\templates\dashboard\base.html:8
+msgid "Dashboard"
+msgstr "داشبورد"
+
+#: .\templates\dashboard\base.html:33
+msgid "Overview"
+msgstr "نمای کلی"
+
+#: .\templates\dashboard\base.html:39
+msgid "Reports"
+msgstr "گزارشات"
+
+#: .\templates\dashboard\base.html:40
+msgid "Back to storefront"
+msgstr "بازگشت به فروشگاه"
+
+#: .\templates\dashboard\home.html:4 .\templates\dashboard\home.html:7
+msgid "Dashboard overview"
+msgstr "نمای کلی داشبورد"
+
+#: .\templates\dashboard\home.html:12
+msgid "Total products"
+msgstr "تعداد کل محصولات"
+
+#: .\templates\dashboard\home.html:18
+msgid "Active products"
+msgstr "محصولات فعال"
+
+#: .\templates\dashboard\home.html:24
+msgid "Total categories"
+msgstr "تعداد کل دسته بندی ها"
+
+#: .\templates\dashboard\home.html:30
+msgid "Total brands"
+msgstr "تعداد کل برندها"
+
+#: .\templates\dashboard\home.html:36
+msgid "Total users"
+msgstr "تعداد کل کاربران"
+
+#: .\templates\dashboard\home.html:48
+msgid "Pending orders"
+msgstr "سفارشات در انتظار"
+
+#: .\templates\dashboard\home.html:66
+msgid "Recent orders"
+msgstr "سفارشات اخیر"
+
+#: .\templates\home.html:4
+msgid "minishop | Home"
+msgstr "مینی شاپ | خانه"
+
+#: .\templates\home.html:12
+msgid "Welcome to minishop"
+msgstr "به مینی شاپ خوش آمدید"
+
+#: .\templates\home.html:13
+msgid ""
+"This is an educational Django project. Products, cart, and orders will be "
+"added in later steps."
+msgstr ""
+"این یک پروژه آموزشی جنگو است. محصولات، سبد خرید و سفارشات در مراحل بعدی "
+"اضافه میشوند."
+
+#: .\templates\home.html:15
+msgid "Discover products"
+msgstr "کشف محصولات"
+
+#: .\templates\home.html:25
+msgid "Recent products"
+msgstr "محصولات اخیر"
+
+#: .\templates\home.html:51
+msgid "View all products"
+msgstr "مشاهده همه محصولات"
+
+#: .\templates\home.html:55
+msgid "No products available yet."
+msgstr "هنوز محصولی موجود نیست."
+
+#: .\templates\home.html:60
+msgid "Page direction: left to right"
+msgstr "جهت صفحه: راست به چپ"

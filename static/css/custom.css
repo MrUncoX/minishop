@@ -1,0 +1,167 @@
+:root {
+  --minishop-navy: #0b2341;
+  --minishop-blue: #1b6ec2;
+  --minishop-bg: #f6f8fb;
+  --minishop-surface: #ffffff;
+  --minishop-text: #1f2937;
+  --minishop-muted: #6b7280;
+  --minishop-border: #dfe5ec;
+  --minishop-success: #198754;
+  --minishop-warning: #ffc107;
+  --minishop-danger: #dc3545;
+  --minishop-radius: .5rem;
+  --minishop-shadow: 0 .25rem .75rem rgba(11, 35, 65, .08);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--minishop-bg);
+  color: var(--minishop-text);
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+a {
+  color: var(--minishop-blue);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--minishop-blue);
+  outline-offset: 2px;
+}
+
+.bg-navy {
+  background-color: var(--minishop-navy) !important;
+}
+
+.text-navy {
+  color: var(--minishop-navy) !important;
+}
+
+.navbar-brand {
+  letter-spacing: .5px;
+}
+
+.page-title {
+  color: var(--minishop-navy);
+  font-weight: 700;
+}
+
+.app-card {
+  background-color: var(--minishop-surface);
+  border: 1px solid var(--minishop-border);
+  border-radius: var(--minishop-radius);
+  box-shadow: var(--minishop-shadow);
+}
+
+.empty-state {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: var(--minishop-muted);
+}
+
+.form-help {
+  color: var(--minishop-muted);
+  font-size: .875rem;
+}
+
+.form-error {
+  color: var(--minishop-danger);
+  font-size: .875rem;
+}
+
+.price-main {
+  color: var(--minishop-navy);
+  font-weight: 700;
+}
+
+.price-discount {
+  color: var(--minishop-success);
+  font-weight: 600;
+}
+
+.stock-ok {
+  color: var(--minishop-success);
+}
+
+.stock-out {
+  color: var(--minishop-danger);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: .25em .6em;
+  border-radius: 999px;
+  font-size: .75rem;
+  font-weight: 600;
+  background-color: var(--minishop-border);
+  color: var(--minishop-text);
+}
+
+.status-pending {
+  background-color: #e7f1ff;
+  color: var(--minishop-navy);
+}
+
+.status-success,
+.status-confirmed,
+.status-delivered,
+.status-active {
+  background-color: #d1e7dd;
+  color: #0f5132;
+}
+
+.status-failed,
+.status-cancelled,
+.status-inactive {
+  background-color: #f8d7da;
+  color: #842029;
+}
+
+.status-shipped {
+  background-color: #cfe2ff;
+  color: #084298;
+}
+
+.pagination-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-top: 1rem;
+}
+
+.image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+  background-color: var(--minishop-bg);
+  color: var(--minishop-muted);
+  font-size: .875rem;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+@media (max-width: 575.98px) {
+  .app-card .card-body {
+    padding: 1.25rem;
+  }
+
+  .display-5 {
+    font-size: 2rem;
+  }
+
+  .status-badge {
+    white-space: nowrap;
+  }
+}

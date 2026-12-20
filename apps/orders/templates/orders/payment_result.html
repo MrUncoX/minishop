@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{% translate "Payment result" %} | {% translate "minishop" %}{% endblock %}
+
+{% block extra_css %}<link href="{% static 'orders/css/orders.css' %}" rel="stylesheet">{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-7">
+    <div class="app-card">
+      <div class="card-body p-4 p-lg-5 text-center">
+        <h1 class="h3 page-title mb-4">{% translate "Payment result" %}</h1>
+        {% if order.payment_status == "Success" %}
+        <div class="alert alert-success">{% translate "Payment successful. Your order is confirmed." %}</div>
+        {% elif order.payment_status == "Failed" %}
+        <div class="alert alert-danger">{% translate "Payment failed. The order details remain available." %}</div>
+        {% else %}
+        <div class="alert alert-info">{% translate "Payment is still pending." %}</div>
+        {% endif %}
+        <p>{% translate "Order number" %}: {{ order.order_number }}</p>
+        <p>{% translate "Order status" %}: {{ order.get_status_display }}</p>
+        <p>{% translate "Payment status" %}: {{ order.get_payment_status_display }}</p>
+        <div class="d-grid gap-2 mt-4">
+          <a href="{% url 'orders:detail' order.id %}" class="btn btn-primary">{% translate "View order" %}</a>
+          <a href="{% url 'orders:history' %}" class="btn btn-outline-primary">{% translate "Back to orders" %}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

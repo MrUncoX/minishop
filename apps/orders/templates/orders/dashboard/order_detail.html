@@ -1,0 +1,65 @@
+{% extends 'dashboard/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Order details" %} | {% translate "minishop" %}{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h1 class="h3 text-navy mb-0">{% translate "Order details" %} #{{ order.order_number }}</h1>
+  <a href="{% url 'dashboard:order_list' %}" class="btn btn-outline-secondary">{% translate "Back to orders" %}</a>
+</div>
+<div class="row g-4">
+  <div class="col-lg-8">
+    <div class="card shadow-sm border-0">
+      <div class="card-body p-4">
+        <h2 class="h5 text-navy mb-3">{% translate "Items" %}</h2>
+        <div class="alert alert-info small">{% translate "Historical item data is read-only." %}</div>
+        <div class="table-responsive">
+          <table class="table table-sm align-middle dashboard-table">
+            <thead><tr>
+              <th>{% translate "Product" %}</th>
+              <th>{% translate "Unit price" %}</th>
+              <th>{% translate "Quantity" %}</th>
+              <th>{% translate "Line total" %}</th>
+            </tr></thead>
+            <tbody>
+              {% for item in order.items.all %}
+              <tr>
+                <td>{{ item.product_name }}</td>
+                <td>{{ item.unit_price }} Toman</td>
+                <td>{{ item.quantity }}</td>
+                <td>{{ item.line_total }} Toman</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <p class="d-flex justify-content-between mb-2"><span>{% translate "Subtotal" %}</span><span>{{ order.subtotal }} Toman</span></p>
+        <p class="d-flex justify-content-between mb-0 fw-bold"><span>{% translate "Total" %}</span><span>{{ order.total }} Toman</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-4">
+    <div class="card shadow-sm border-0">
+      <div class="card-body p-4">
+        <h2 class="h5 text-navy mb-3">{% translate "Shipping address" %}</h2>
+        <p class="mb-1">{{ order.first_name }} {{ order.last_name }}</p>
+        <p class="mb-1">{{ order.phone }}</p>
+        <p class="mb-1">{{ order.province }} / {{ order.city }}</p>
+        <p class="mb-1">{{ order.full_address }}</p>
+        <p class="mb-3">{{ order.postal_code }}</p>
+        <hr>
+        <p class="mb-1">{% translate "Order status" %}: <span class="badge badge-status-{{ order.status }}">{{ order.get_status_display }}</span></p>
+        <p class="mb-3">{% translate "Payment status" %}: <span class="badge badge-status-{{ order.payment_status }}">{{ order.get_payment_status_display }}</span></p>
+        <hr>
+        <h3 class="h6 text-navy">{% translate "Update status" %}</h3>
+        <form method="post" action="{% url 'dashboard:order_status' order.id %}" class="dashboard-form">
+          {% csrf_token %}
+          {% include 'dashboard/_form.html' with form=status_form %}
+          <button type="submit" class="btn btn-primary">{% translate "Save" %}</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

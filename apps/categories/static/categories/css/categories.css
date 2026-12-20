@@ -1,0 +1,11 @@
+.category-card {
+  border-color: var(--minishop-border);
+}
+
+.category-card:hover {
+  border-color: var(--minishop-blue);
+}
+
+.category-card .card-title a {
+  text-decoration: none;
+}

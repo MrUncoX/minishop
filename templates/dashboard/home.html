@@ -1,0 +1,95 @@
+{% extends 'dashboard/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Dashboard overview" %} | {% translate "minishop" %}{% endblock %}
+
+{% block content %}
+<h1 class="h3 mb-4 text-navy">{% translate "Dashboard overview" %}</h1>
+
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Total products" %}</div>
+      <div class="stat-value">{{ total_products }}</div>
+    </div></div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Active products" %}</div>
+      <div class="stat-value">{{ active_products }}</div>
+    </div></div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Total categories" %}</div>
+      <div class="stat-value">{{ total_categories }}</div>
+    </div></div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Total brands" %}</div>
+      <div class="stat-value">{{ total_brands }}</div>
+    </div></div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Total users" %}</div>
+      <div class="stat-value">{{ total_users }}</div>
+    </div></div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Total orders" %}</div>
+      <div class="stat-value">{{ total_orders }}</div>
+    </div></div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Pending orders" %}</div>
+      <div class="stat-value">{{ pending_orders }}</div>
+    </div></div>
+  </div>
+  <div class="col-6 col-md-4 col-xl-3">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Successful payments" %}</div>
+      <div class="stat-value">{{ successful_payments }}</div>
+    </div></div>
+  </div>
+  <div class="col-12 col-md-6">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Total sales" %}</div>
+      <div class="stat-value">{{ total_sales }} Toman</div>
+    </div></div>
+  </div>
+</div>
+
+<h2 class="h5 text-navy mb-3">{% translate "Recent orders" %}</h2>
+{% if recent_orders %}
+<div class="table-responsive">
+  <table class="table align-middle dashboard-table">
+    <thead><tr>
+      <th>{% translate "Order number" %}</th>
+      <th>{% translate "Date" %}</th>
+      <th>{% translate "Status" %}</th>
+      <th>{% translate "Payment status" %}</th>
+      <th>{% translate "Total" %}</th>
+      <th></th>
+    </tr></thead>
+    <tbody>
+      {% for order in recent_orders %}
+      <tr>
+        <td>{{ order.order_number }}</td>
+        <td>{{ order.created_at|date:"Y-m-d H:i" }}</td>
+        <td>{{ order.get_status_display }}</td>
+        <td>{{ order.get_payment_status_display }}</td>
+        <td>{{ order.total }} Toman</td>
+        <td><a href="{% url 'dashboard:order_detail' order.id %}" class="btn btn-sm btn-outline-primary">{% translate "View order" %}</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<div class="alert alert-info">{% translate "No orders yet." %}</div>
+{% endif %}
+{% endblock %}

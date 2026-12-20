@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{% translate "minishop | Home" %}{% endblock %}
+
+{% block extra_css %}<link href="{% static 'products/css/products.css' %}" rel="stylesheet">{% endblock %}
+
+{% block content %}
+<section class="app-card p-4 p-lg-5 mb-4">
+  <div class="row align-items-center g-4">
+    <div class="col-lg-7">
+      <h1 class="display-5 fw-bold text-navy mb-3">{% translate "Welcome to minishop" %}</h1>
+      <p class="lead text-muted">{% translate "This is an educational Django project. Products, cart, and orders will be added in later steps." %}</p>
+      <div class="d-flex flex-wrap gap-2 mt-4">
+        <a href="{% url 'products:list' %}" class="btn btn-primary">{% translate "Discover products" %}</a>
+        <a href="{% url 'categories:list' %}" class="btn btn-outline-primary">{% translate "Browse categories" %}</a>
+      </div>
+    </div>
+    <div class="col-lg-5 text-center">
+      <span class="display-1 fw-bold text-navy" aria-hidden="true">S</span>
+    </div>
+  </div>
+</section>
+
+<h2 class="h4 text-navy mb-3">{% translate "Recent products" %}</h2>
+{% if recent_products %}
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3">
+  {% for product in recent_products %}
+  <div class="col">
+    <div class="card h-100 app-card">
+      {% if product.image %}
+      <img src="{{ product.image.url }}" class="card-img-top product-image" alt="{{ product.get_name }}">
+      {% else %}
+      <div class="image-placeholder">{% translate "No image available" %}</div>
+      {% endif %}
+      <div class="card-body d-flex flex-column">
+        <h3 class="h6 mb-1">
+          <a href="{{ product.get_absolute_url }}" class="text-navy text-decoration-none">{{ product.get_name }}</a>
+        </h3>
+        <p class="small text-muted mb-2">{{ product.category.get_name }}</p>
+        <p class="price-main mb-1">{{ product.price }} Toman</p>
+        {% if product.discount %}
+        <p class="price-discount small mb-0">{{ product.discounted_price }} Toman ({{ product.discount }}%)</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+<div class="mt-4">
+  <a href="{% url 'products:list' %}" class="btn btn-outline-primary">{% translate "View all products" %}</a>
+</div>
+{% else %}
+<div class="app-card empty-state">
+  <p class="mb-3">{% translate "No products available yet." %}</p>
+  <a href="{% url 'categories:list' %}" class="btn btn-outline-primary">{% translate "Browse categories" %}</a>
+</div>
+{% endif %}
+
+<p class="small text-muted mt-4 mb-0">{% translate "Page direction: left to right" %}</p>
+{% endblock %}

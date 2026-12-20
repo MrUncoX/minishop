@@ -1,0 +1,76 @@
+{% extends 'dashboard/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Sales reports" %} | {% translate "minishop" %}{% endblock %}
+
+{% block content %}
+<h1 class="h3 mb-4 text-navy">{% translate "Sales reports" %}</h1>
+<div class="row g-3 mb-4">
+  <div class="col-md-4">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Total orders" %}</div>
+      <div class="stat-value">{{ total_orders }}</div>
+    </div></div>
+  </div>
+  <div class="col-md-4">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Successful payments" %}</div>
+      <div class="stat-value">{{ successful_count }}</div>
+    </div></div>
+  </div>
+  <div class="col-md-4">
+    <div class="card stat-card shadow-sm border-0"><div class="card-body">
+      <div class="stat-label">{% translate "Total sales" %}</div>
+      <div class="stat-value">{{ total_sales }} Toman</div>
+    </div></div>
+  </div>
+</div>
+
+<h2 class="h5 text-navy mb-3">{% translate "Daily sales" %}</h2>
+{% if daily %}
+<div class="table-responsive mb-4">
+  <table class="table align-middle dashboard-table">
+    <thead><tr>
+      <th>{% translate "Date" %}</th>
+      <th>{% translate "Orders" %}</th>
+      <th>{% translate "Sales" %}</th>
+    </tr></thead>
+    <tbody>
+      {% for row in daily %}
+      <tr>
+        <td>{{ row.day|date:"Y-m-d" }}</td>
+        <td>{{ row.count }}</td>
+        <td>{{ row.total }} Toman</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<div class="alert alert-info">{% translate "No successful sales yet." %}</div>
+{% endif %}
+
+<h2 class="h5 text-navy mb-3">{% translate "Best-selling products" %}</h2>
+{% if best_sellers %}
+<div class="table-responsive">
+  <table class="table align-middle dashboard-table">
+    <thead><tr>
+      <th>{% translate "Product" %}</th>
+      <th>{% translate "Quantity sold" %}</th>
+      <th>{% translate "Revenue" %}</th>
+    </tr></thead>
+    <tbody>
+      {% for row in best_sellers %}
+      <tr>
+        <td>{{ row.product_name }}</td>
+        <td>{{ row.quantity }}</td>
+        <td>{{ row.revenue }} Toman</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<div class="alert alert-info">{% translate "No sales data yet." %}</div>
+{% endif %}
+{% endblock %}

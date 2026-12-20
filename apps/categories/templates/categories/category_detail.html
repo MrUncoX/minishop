@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{{ category.get_name }} | {% translate "Categories" %}{% endblock %}
+
+{% block extra_css %}<link href="{% static 'categories/css/categories.css' %}" rel="stylesheet">{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="{% url 'categories:list' %}">{% translate "Categories" %}</a></li>
+        <li class="breadcrumb-item active" aria-current="page">{{ category.get_name }}</li>
+      </ol>
+    </nav>
+    <div class="app-card p-4">
+      <h1 class="h3 page-title">{{ category.get_name }}</h1>
+      {% if category.get_description %}
+      <p class="text-muted">{{ category.get_description }}</p>
+      {% endif %}
+      <div class="d-flex flex-wrap gap-2">
+        <a href="{% url 'products:list' %}?category={{ category.slug }}" class="btn btn-primary">{% translate "View products in this category" %}</a>
+        <a href="{% url 'categories:list' %}" class="btn btn-outline-primary">{% translate "Back to categories" %}</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

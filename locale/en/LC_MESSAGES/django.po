@@ -1,0 +1,1070 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: minishop 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 19:38+0330\n"
+"PO-Revision-Date: 2026-11-22 00:00+0000\n"
+"Last-Translator: minishop\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\accounts\dashboard_views.py:34
+msgid "Superuser accounts cannot be modified here."
+msgstr "Superuser accounts cannot be modified here."
+
+#: .\accounts\dashboard_views.py:36
+msgid "You cannot deactivate your own account."
+msgstr "You cannot deactivate your own account."
+
+#: .\accounts\dashboard_views.py:40
+msgid "User status changed."
+msgstr "User status changed."
+
+#: .\accounts\forms.py:8
+#: .\accounts\templates\accounts\dashboard\user_list.html:20
+#: .\accounts\templates\accounts\profile.html:17
+msgid "Email"
+msgstr "Email"
+
+#: .\accounts\forms.py:17
+msgid "A user with this email already exists."
+msgstr "A user with this email already exists."
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:3
+#: .\categories\templates\categories\dashboard\category_list.html:3
+#: .\products\templates\products\dashboard\brand_list.html:3
+#: .\products\templates\products\dashboard\product_list.html:3
+msgid "Are you sure?"
+msgstr "Are you sure?"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:5
+#: .\accounts\templates\accounts\dashboard\user_list.html:8
+#: .\templates\dashboard\base.html:37
+msgid "Users"
+msgstr "Users"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:5
+#: .\accounts\templates\accounts\login.html:4
+#: .\accounts\templates\accounts\profile.html:4
+#: .\accounts\templates\accounts\register.html:4
+#: .\cart\templates\cart\cart_detail.html:4
+#: .\categories\templates\categories\category_list.html:4
+#: .\categories\templates\categories\dashboard\category_form.html:4
+#: .\categories\templates\categories\dashboard\category_list.html:5
+#: .\orders\templates\orders\checkout.html:4
+#: .\orders\templates\orders\dashboard\order_detail.html:4
+#: .\orders\templates\orders\dashboard\order_list.html:4
+#: .\orders\templates\orders\dashboard\report.html:4
+#: .\orders\templates\orders\order_detail.html:4
+#: .\orders\templates\orders\order_history.html:4
+#: .\orders\templates\orders\payment_result.html:4
+#: .\products\templates\products\dashboard\brand_form.html:4
+#: .\products\templates\products\dashboard\brand_list.html:5
+#: .\products\templates\products\dashboard\product_form.html:4
+#: .\products\templates\products\dashboard\product_list.html:5
+#: .\products\templates\products\product_list.html:4 .\templates\base.html:8
+#: .\templates\base.html:21 .\templates\dashboard\base.html:8
+#: .\templates\dashboard\base.html:20 .\templates\dashboard\base.html:31
+#: .\templates\dashboard\home.html:4
+msgid "minishop"
+msgstr "minishop"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:11
+#: .\accounts\templates\accounts\dashboard\user_list.html:13
+#: .\orders\templates\orders\dashboard\order_list.html:10
+#: .\orders\templates\orders\dashboard\order_list.html:28
+#: .\products\templates\products\dashboard\product_list.html:40
+#: .\products\templates\products\product_list.html:38
+msgid "Search"
+msgstr "Search"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:19
+#: .\accounts\templates\accounts\profile.html:15
+msgid "Username"
+msgstr "Username"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:21
+msgid "Date joined"
+msgstr "Date joined"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:22
+#: .\categories\templates\categories\dashboard\category_list.html:18
+#: .\orders\dashboard_forms.py:8 .\orders\models.py:52
+#: .\orders\templates\orders\dashboard\order_list.html:37
+#: .\orders\templates\orders\order_history.html:19
+#: .\products\templates\products\dashboard\brand_list.html:18
+#: .\products\templates\products\dashboard\product_list.html:52
+#: .\templates\dashboard\home.html:73
+msgid "Status"
+msgstr "Status"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:23
+#: .\accounts\templates\accounts\dashboard\user_list.html:38
+msgid "Staff"
+msgstr "Staff"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:24
+#: .\categories\templates\categories\dashboard\category_list.html:19
+#: .\orders\templates\orders\dashboard\order_list.html:40
+#: .\products\templates\products\dashboard\brand_list.html:19
+#: .\products\templates\products\dashboard\product_list.html:53
+msgid "Actions"
+msgstr "Actions"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:33
+#: .\categories\models.py:12
+#: .\categories\templates\categories\dashboard\category_list.html:27
+#: .\products\models.py:18 .\products\models.py:81
+#: .\products\templates\products\dashboard\brand_list.html:27
+#: .\products\templates\products\dashboard\product_list.html:36
+#: .\products\templates\products\dashboard\product_list.html:64
+msgid "Active"
+msgstr "Active"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:34
+#: .\categories\templates\categories\dashboard\category_list.html:28
+#: .\products\templates\products\dashboard\brand_list.html:28
+#: .\products\templates\products\dashboard\product_list.html:37
+#: .\products\templates\products\dashboard\product_list.html:65
+msgid "Inactive"
+msgstr "Inactive"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:37
+msgid "Superuser"
+msgstr "Superuser"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:47
+#: .\categories\templates\categories\dashboard\category_list.html:34
+#: .\products\templates\products\dashboard\brand_list.html:34
+#: .\products\templates\products\dashboard\product_list.html:71
+msgid "Deactivate"
+msgstr "Deactivate"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:47
+#: .\categories\templates\categories\dashboard\category_list.html:34
+#: .\products\templates\products\dashboard\brand_list.html:34
+#: .\products\templates\products\dashboard\product_list.html:71
+msgid "Activate"
+msgstr "Activate"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:57
+#: .\orders\templates\orders\dashboard\order_list.html:58
+#: .\products\templates\products\dashboard\product_list.html:87
+#: .\products\templates\products\product_list.html:83
+msgid "Previous"
+msgstr "Previous"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:58
+#: .\orders\templates\orders\dashboard\order_list.html:59
+#: .\products\templates\products\dashboard\product_list.html:90
+#: .\products\templates\products\product_list.html:87
+msgid "Next"
+msgstr "Next"
+
+#: .\accounts\templates\accounts\dashboard\user_list.html:61
+msgid "No users found."
+msgstr "No users found."
+
+#: .\accounts\templates\accounts\login.html:4
+#: .\accounts\templates\accounts\login.html:18
+msgid "Log in"
+msgstr "Log in"
+
+#: .\accounts\templates\accounts\login.html:13
+msgid "Welcome back"
+msgstr "Welcome back"
+
+#: .\accounts\templates\accounts\login.html:21
+msgid "Don't have an account?"
+msgstr "Don't have an account?"
+
+#: .\accounts\templates\accounts\login.html:21 .\templates\base.html:57
+msgid "Register"
+msgstr "Register"
+
+#: .\accounts\templates\accounts\profile.html:4
+#: .\accounts\templates\accounts\profile.html:13
+msgid "Account profile"
+msgstr "Account profile"
+
+#: .\accounts\templates\accounts\profile.html:19
+msgid "Member since"
+msgstr "Member since"
+
+#: .\accounts\templates\accounts\register.html:4
+#: .\accounts\templates\accounts\register.html:18
+msgid "Sign up"
+msgstr "Sign up"
+
+#: .\accounts\templates\accounts\register.html:13
+msgid "Create your account"
+msgstr "Create your account"
+
+#: .\accounts\templates\accounts\register.html:17
+msgid "Use at least 8 characters with letters and numbers."
+msgstr "Use at least 8 characters with letters and numbers."
+
+#: .\accounts\templates\accounts\register.html:21
+msgid "Already have an account?"
+msgstr "Already have an account?"
+
+#: .\accounts\templates\accounts\register.html:21 .\templates\base.html:54
+msgid "Login"
+msgstr "Login"
+
+#: .\accounts\views.py:19
+msgid "Registration successful. Please log in."
+msgstr "Registration successful. Please log in."
+
+#: .\accounts\views.py:35
+msgid "You have been logged out."
+msgstr "You have been logged out."
+
+#: .\cart\templates\cart\cart_detail.html:4
+#: .\cart\templates\cart\cart_detail.html:11 .\templates\base.html:34
+msgid "Cart"
+msgstr "Cart"
+
+#: .\cart\templates\cart\cart_detail.html:14
+msgid ""
+"Some items were adjusted or removed because they are no longer available."
+msgstr ""
+"Some items were adjusted or removed because they are no longer available."
+
+#: .\cart\templates\cart\cart_detail.html:22 .\orders\models.py:90
+#: .\orders\templates\orders\checkout.html:36
+#: .\orders\templates\orders\dashboard\order_detail.html:20
+#: .\orders\templates\orders\dashboard\report.html:58
+#: .\orders\templates\orders\order_detail.html:19 .\products\models.py:86
+#: .\products\templates\products\dashboard\product_list.html:47
+msgid "Product"
+msgstr "Product"
+
+#: .\cart\templates\cart\cart_detail.html:23 .\orders\models.py:96
+#: .\orders\templates\orders\dashboard\order_detail.html:21
+#: .\orders\templates\orders\order_detail.html:20
+msgid "Unit price"
+msgstr "Unit price"
+
+#: .\cart\templates\cart\cart_detail.html:24
+#: .\cart\templates\cart\cart_detail.html:44 .\orders\models.py:97
+#: .\orders\templates\orders\checkout.html:37
+#: .\orders\templates\orders\dashboard\order_detail.html:22
+#: .\orders\templates\orders\order_detail.html:21
+msgid "Quantity"
+msgstr "Quantity"
+
+#: .\cart\templates\cart\cart_detail.html:25 .\orders\models.py:98
+#: .\orders\templates\orders\checkout.html:38
+#: .\orders\templates\orders\dashboard\order_detail.html:23
+#: .\orders\templates\orders\order_detail.html:22
+msgid "Line total"
+msgstr "Line total"
+
+#: .\cart\templates\cart\cart_detail.html:45
+msgid "Update"
+msgstr "Update"
+
+#: .\cart\templates\cart\cart_detail.html:52
+msgid "Remove"
+msgstr "Remove"
+
+#: .\cart\templates\cart\cart_detail.html:65 .\orders\models.py:49
+#: .\orders\templates\orders\checkout.html:51
+#: .\orders\templates\orders\dashboard\order_detail.html:37
+#: .\orders\templates\orders\order_detail.html:37
+msgid "Subtotal"
+msgstr "Subtotal"
+
+#: .\cart\templates\cart\cart_detail.html:66 .\orders\models.py:50
+#: .\orders\templates\orders\checkout.html:52
+#: .\orders\templates\orders\dashboard\order_detail.html:38
+#: .\orders\templates\orders\dashboard\order_list.html:39
+#: .\orders\templates\orders\order_detail.html:38
+#: .\orders\templates\orders\order_history.html:21
+#: .\templates\dashboard\home.html:75
+msgid "Total"
+msgstr "Total"
+
+#: .\cart\templates\cart\cart_detail.html:68
+#: .\orders\templates\orders\checkout.html:4
+msgid "Checkout"
+msgstr "Checkout"
+
+#: .\cart\templates\cart\cart_detail.html:69
+#: .\cart\templates\cart\cart_detail.html:82
+msgid "Continue shopping"
+msgstr "Continue shopping"
+
+#: .\cart\templates\cart\cart_detail.html:72
+msgid "Clear cart"
+msgstr "Clear cart"
+
+#: .\cart\templates\cart\cart_detail.html:81 .\orders\services.py:15
+#: .\orders\views.py:18
+msgid "Your cart is empty."
+msgstr "Your cart is empty."
+
+#: .\cart\views.py:25 .\cart\views.py:39
+msgid "This product is not available."
+msgstr "This product is not available."
+
+#: .\cart\views.py:27
+msgid "This product is out of stock."
+msgstr "This product is out of stock."
+
+#: .\cart\views.py:30
+msgid "Product added to cart."
+msgstr "Product added to cart."
+
+#: .\cart\views.py:46
+msgid "Quantity must be a positive number."
+msgstr "Quantity must be a positive number."
+
+#: .\cart\views.py:49
+msgid "Quantity cannot exceed available stock."
+msgstr "Quantity cannot exceed available stock."
+
+#: .\cart\views.py:52
+msgid "Cart updated."
+msgstr "Cart updated."
+
+#: .\cart\views.py:59
+msgid "Product removed from cart."
+msgstr "Product removed from cart."
+
+#: .\cart\views.py:66
+msgid "Cart cleared."
+msgstr "Cart cleared."
+
+#: .\categories\dashboard_views.py:28
+msgid "Category saved."
+msgstr "Category saved."
+
+#: .\categories\dashboard_views.py:45
+msgid "Category status changed."
+msgstr "Category status changed."
+
+#: .\categories\models.py:7 .\products\models.py:15 .\products\models.py:37
+msgid "Name (Persian)"
+msgstr "Name (Persian)"
+
+#: .\categories\models.py:8 .\products\models.py:16 .\products\models.py:38
+msgid "Name (English)"
+msgstr "Name (English)"
+
+#: .\categories\models.py:9
+#: .\categories\templates\categories\dashboard\category_list.html:17
+#: .\products\models.py:17 .\products\models.py:39
+#: .\products\templates\products\dashboard\brand_list.html:17
+msgid "Slug"
+msgstr "Slug"
+
+#: .\categories\models.py:10 .\products\models.py:40
+msgid "Description (Persian)"
+msgstr "Description (Persian)"
+
+#: .\categories\models.py:11 .\products\models.py:41
+msgid "Description (English)"
+msgstr "Description (English)"
+
+#: .\categories\models.py:13 .\orders\models.py:63 .\products\models.py:19
+#: .\products\models.py:82
+msgid "Created at"
+msgstr "Created at"
+
+#: .\categories\models.py:14 .\orders\models.py:64 .\products\models.py:20
+#: .\products\models.py:83
+msgid "Updated at"
+msgstr "Updated at"
+
+#: .\categories\models.py:17 .\products\models.py:52
+#: .\products\templates\products\dashboard\product_list.html:48
+#: .\products\templates\products\product_list.html:20
+msgid "Category"
+msgstr "Category"
+
+#: .\categories\models.py:18
+#: .\categories\templates\categories\category_detail.html:4
+#: .\categories\templates\categories\category_detail.html:13
+#: .\categories\templates\categories\category_list.html:4
+#: .\categories\templates\categories\category_list.html:11
+#: .\categories\templates\categories\dashboard\category_list.html:5
+#: .\categories\templates\categories\dashboard\category_list.html:9
+#: .\templates\base.html:37 .\templates\dashboard\base.html:35
+msgid "Categories"
+msgstr "Categories"
+
+#: .\categories\templates\categories\category_detail.html:23
+msgid "View products in this category"
+msgstr "View products in this category"
+
+#: .\categories\templates\categories\category_detail.html:24
+msgid "Back to categories"
+msgstr "Back to categories"
+
+#: .\categories\templates\categories\category_list.html:30
+msgid "No active categories are available."
+msgstr "No active categories are available."
+
+#: .\categories\templates\categories\dashboard\category_form.html:4
+#: .\categories\templates\categories\dashboard\category_form.html:7
+msgid "Edit category"
+msgstr "Edit category"
+
+#: .\categories\templates\categories\dashboard\category_form.html:4
+#: .\categories\templates\categories\dashboard\category_form.html:7
+msgid "Create category"
+msgstr "Create category"
+
+#: .\categories\templates\categories\dashboard\category_form.html:13
+#: .\orders\templates\orders\dashboard\order_detail.html:59
+#: .\products\templates\products\dashboard\brand_form.html:13
+#: .\products\templates\products\dashboard\product_form.html:13
+msgid "Save"
+msgstr "Save"
+
+#: .\categories\templates\categories\dashboard\category_form.html:14
+#: .\products\templates\products\dashboard\brand_form.html:14
+#: .\products\templates\products\dashboard\product_form.html:14
+msgid "Cancel"
+msgstr "Cancel"
+
+#: .\categories\templates\categories\dashboard\category_list.html:10
+msgid "Add category"
+msgstr "Add category"
+
+#: .\categories\templates\categories\dashboard\category_list.html:16
+#: .\products\templates\products\dashboard\brand_list.html:16
+msgid "Name"
+msgstr "Name"
+
+#: .\categories\templates\categories\dashboard\category_list.html:31
+#: .\products\templates\products\dashboard\brand_list.html:31
+#: .\products\templates\products\dashboard\product_list.html:68
+msgid "Edit"
+msgstr "Edit"
+
+#: .\categories\templates\categories\dashboard\category_list.html:43
+msgid "No categories found."
+msgstr "No categories found."
+
+#: .\config\settings.py:122
+msgid "Persian"
+msgstr "Persian"
+
+#: .\config\settings.py:123
+msgid "English"
+msgstr "English"
+
+#: .\orders\dashboard_views.py:69
+msgid "Order status changed."
+msgstr "Order status changed."
+
+#: .\orders\dashboard_views.py:71
+msgid "Invalid order status."
+msgstr "Invalid order status."
+
+#: .\orders\forms.py:6 .\orders\models.py:42
+msgid "First name"
+msgstr "First name"
+
+#: .\orders\forms.py:7 .\orders\models.py:43
+msgid "Last name"
+msgstr "Last name"
+
+#: .\orders\forms.py:8 .\orders\models.py:44
+msgid "Phone"
+msgstr "Phone"
+
+#: .\orders\forms.py:9 .\orders\models.py:45
+msgid "Province"
+msgstr "Province"
+
+#: .\orders\forms.py:10 .\orders\models.py:46
+msgid "City"
+msgstr "City"
+
+#: .\orders\forms.py:12 .\orders\models.py:47
+msgid "Full address"
+msgstr "Full address"
+
+#: .\orders\forms.py:15 .\orders\models.py:48
+msgid "Postal code"
+msgstr "Postal code"
+
+#: .\orders\models.py:16 .\orders\models.py:24
+msgid "Pending"
+msgstr "Pending"
+
+#: .\orders\models.py:17
+msgid "Confirmed"
+msgstr "Confirmed"
+
+#: .\orders\models.py:18
+msgid "Shipped"
+msgstr "Shipped"
+
+#: .\orders\models.py:19
+msgid "Delivered"
+msgstr "Delivered"
+
+#: .\orders\models.py:20
+msgid "Cancelled"
+msgstr "Cancelled"
+
+#: .\orders\models.py:25
+msgid "Success"
+msgstr "Success"
+
+#: .\orders\models.py:26
+msgid "Failed"
+msgstr "Failed"
+
+#: .\orders\models.py:32
+msgid "User"
+msgstr "User"
+
+#: .\orders\models.py:37 .\orders\templates\orders\dashboard\order_list.html:34
+#: .\orders\templates\orders\order_history.html:17
+#: .\orders\templates\orders\payment_result.html:21
+#: .\templates\dashboard\home.html:71
+msgid "Order number"
+msgstr "Order number"
+
+#: .\orders\models.py:58
+#: .\orders\templates\orders\dashboard\order_detail.html:53
+#: .\orders\templates\orders\dashboard\order_list.html:38
+#: .\orders\templates\orders\order_detail.html:53
+#: .\orders\templates\orders\order_history.html:20
+#: .\orders\templates\orders\payment_result.html:23
+#: .\templates\dashboard\home.html:74
+msgid "Payment status"
+msgstr "Payment status"
+
+#: .\orders\models.py:67 .\orders\models.py:84
+msgid "Order"
+msgstr "Order"
+
+#: .\orders\models.py:68 .\orders\templates\orders\dashboard\order_list.html:4
+#: .\orders\templates\orders\dashboard\order_list.html:7
+#: .\orders\templates\orders\dashboard\report.html:35 .\templates\base.html:41
+#: .\templates\dashboard\base.html:38
+msgid "Orders"
+msgstr "Orders"
+
+#: .\orders\models.py:95
+msgid "Product name"
+msgstr "Product name"
+
+#: .\orders\models.py:101
+msgid "Order item"
+msgstr "Order item"
+
+#: .\orders\models.py:102
+msgid "Order items"
+msgstr "Order items"
+
+#: .\orders\services.py:28
+msgid "Some products are no longer available."
+msgstr "Some products are no longer available."
+
+#: .\orders\services.py:62 .\orders\services.py:67 .\orders\services.py:87
+msgid "This order has already been processed."
+msgstr "This order has already been processed."
+
+#: .\orders\services.py:74
+msgid "Not enough stock to complete payment."
+msgstr "Not enough stock to complete payment."
+
+#: .\orders\services.py:82 .\orders\templates\orders\payment_result.html:15
+msgid "Payment successful. Your order is confirmed."
+msgstr "Payment successful. Your order is confirmed."
+
+#: .\orders\services.py:90 .\orders\templates\orders\payment_result.html:17
+msgid "Payment failed. The order details remain available."
+msgstr "Payment failed. The order details remain available."
+
+#: .\orders\services.py:91
+msgid "Invalid payment outcome."
+msgstr "Invalid payment outcome."
+
+#: .\orders\templates\orders\checkout.html:13
+#: .\orders\templates\orders\dashboard\order_detail.html:45
+#: .\orders\templates\orders\order_detail.html:45
+msgid "Shipping address"
+msgstr "Shipping address"
+
+#: .\orders\templates\orders\checkout.html:24
+msgid "Place order"
+msgstr "Place order"
+
+#: .\orders\templates\orders\checkout.html:32
+msgid "Order summary"
+msgstr "Order summary"
+
+#: .\orders\templates\orders\checkout.html:53
+#: .\orders\templates\orders\order_detail.html:55
+msgid ""
+"This is a simulated payment. No real payment is processed and no financial "
+"data is collected."
+msgstr ""
+"This is a simulated payment. No real payment is processed and no financial "
+"data is collected."
+
+#: .\orders\templates\orders\dashboard\order_detail.html:4
+#: .\orders\templates\orders\dashboard\order_detail.html:8
+#: .\orders\templates\orders\order_detail.html:4
+#: .\orders\templates\orders\order_detail.html:13
+msgid "Order details"
+msgstr "Order details"
+
+#: .\orders\templates\orders\dashboard\order_detail.html:9
+#: .\orders\templates\orders\order_detail.html:73
+#: .\orders\templates\orders\payment_result.html:26
+msgid "Back to orders"
+msgstr "Back to orders"
+
+#: .\orders\templates\orders\dashboard\order_detail.html:15
+#: .\orders\templates\orders\order_detail.html:14
+msgid "Items"
+msgstr "Items"
+
+#: .\orders\templates\orders\dashboard\order_detail.html:16
+msgid "Historical item data is read-only."
+msgstr "Historical item data is read-only."
+
+#: .\orders\templates\orders\dashboard\order_detail.html:52
+#: .\orders\templates\orders\order_detail.html:52
+#: .\orders\templates\orders\payment_result.html:22
+msgid "Order status"
+msgstr "Order status"
+
+#: .\orders\templates\orders\dashboard\order_detail.html:55
+msgid "Update status"
+msgstr "Update status"
+
+#: .\orders\templates\orders\dashboard\order_list.html:14
+#: .\products\templates\products\dashboard\product_list.html:35
+msgid "All statuses"
+msgstr "All statuses"
+
+#: .\orders\templates\orders\dashboard\order_list.html:22
+msgid "All payment statuses"
+msgstr "All payment statuses"
+
+#: .\orders\templates\orders\dashboard\order_list.html:35
+msgid "Customer"
+msgstr "Customer"
+
+#: .\orders\templates\orders\dashboard\order_list.html:36
+#: .\orders\templates\orders\dashboard\report.html:34
+#: .\orders\templates\orders\order_history.html:18
+#: .\templates\dashboard\home.html:72
+msgid "Date"
+msgstr "Date"
+
+#: .\orders\templates\orders\dashboard\order_list.html:51
+#: .\orders\templates\orders\order_history.html:34
+#: .\orders\templates\orders\payment_result.html:25
+#: .\templates\dashboard\home.html:86
+msgid "View order"
+msgstr "View order"
+
+#: .\orders\templates\orders\dashboard\order_list.html:62
+msgid "No orders found."
+msgstr "No orders found."
+
+#: .\orders\templates\orders\dashboard\report.html:4
+#: .\orders\templates\orders\dashboard\report.html:7
+msgid "Sales reports"
+msgstr "Sales reports"
+
+#: .\orders\templates\orders\dashboard\report.html:11
+#: .\templates\dashboard\home.html:42
+msgid "Total orders"
+msgstr "Total orders"
+
+#: .\orders\templates\orders\dashboard\report.html:17
+#: .\templates\dashboard\home.html:54
+msgid "Successful payments"
+msgstr "Successful payments"
+
+#: .\orders\templates\orders\dashboard\report.html:23
+#: .\templates\dashboard\home.html:60
+msgid "Total sales"
+msgstr "Total sales"
+
+#: .\orders\templates\orders\dashboard\report.html:29
+msgid "Daily sales"
+msgstr "Daily sales"
+
+#: .\orders\templates\orders\dashboard\report.html:36
+msgid "Sales"
+msgstr "Sales"
+
+#: .\orders\templates\orders\dashboard\report.html:50
+msgid "No successful sales yet."
+msgstr "No successful sales yet."
+
+#: .\orders\templates\orders\dashboard\report.html:53
+msgid "Best-selling products"
+msgstr "Best-selling products"
+
+#: .\orders\templates\orders\dashboard\report.html:59
+msgid "Quantity sold"
+msgstr "Quantity sold"
+
+#: .\orders\templates\orders\dashboard\report.html:60
+msgid "Revenue"
+msgstr "Revenue"
+
+#: .\orders\templates\orders\dashboard\report.html:74
+msgid "No sales data yet."
+msgstr "No sales data yet."
+
+#: .\orders\templates\orders\order_detail.html:59
+msgid "Pay successfully"
+msgstr "Pay successfully"
+
+#: .\orders\templates\orders\order_detail.html:63
+msgid "Simulate failed payment"
+msgstr "Simulate failed payment"
+
+#: .\orders\templates\orders\order_detail.html:66
+#: .\orders\templates\orders\payment_result.html:4
+#: .\orders\templates\orders\payment_result.html:13
+msgid "Payment result"
+msgstr "Payment result"
+
+#: .\orders\templates\orders\order_history.html:4
+#: .\orders\templates\orders\order_history.html:11
+msgid "Order history"
+msgstr "Order history"
+
+#: .\orders\templates\orders\order_history.html:42
+#: .\templates\dashboard\home.html:93
+msgid "No orders yet."
+msgstr "No orders yet."
+
+#: .\orders\templates\orders\payment_result.html:19
+msgid "Payment is still pending."
+msgstr "Payment is still pending."
+
+#: .\orders\views.py:31
+msgid "Order created. Please complete the simulated payment."
+msgstr "Order created. Please complete the simulated payment."
+
+#: .\products\admin.py:14 .\products\admin.py:36
+msgid "Persian content"
+msgstr "Persian content"
+
+#: .\products\admin.py:15 .\products\admin.py:37
+msgid "English content"
+msgstr "English content"
+
+#: .\products\admin.py:16
+msgid "Settings"
+msgstr "Settings"
+
+#: .\products\admin.py:38
+msgid "Relations"
+msgstr "Relations"
+
+#: .\products\admin.py:39
+msgid "Pricing and stock"
+msgstr "Pricing and stock"
+
+#: .\products\dashboard_forms.py:8
+#: .\products\templates\products\dashboard\product_list.html:76
+msgid "Remove image"
+msgstr "Remove image"
+
+#: .\products\dashboard_views.py:65
+msgid "Product saved."
+msgstr "Product saved."
+
+#: .\products\dashboard_views.py:82
+msgid "Product status changed."
+msgstr "Product status changed."
+
+#: .\products\dashboard_views.py:94
+msgid "Product image removed."
+msgstr "Product image removed."
+
+#: .\products\dashboard_views.py:114
+msgid "Brand saved."
+msgstr "Brand saved."
+
+#: .\products\dashboard_views.py:131
+msgid "Brand status changed."
+msgstr "Brand status changed."
+
+#: .\products\models.py:23 .\products\models.py:44
+#: .\products\templates\products\dashboard\product_list.html:49
+#: .\products\templates\products\product_list.html:29
+msgid "Brand"
+msgstr "Brand"
+
+#: .\products\models.py:24
+#: .\products\templates\products\dashboard\brand_list.html:5
+#: .\products\templates\products\dashboard\brand_list.html:9
+#: .\templates\dashboard\base.html:36
+msgid "Brands"
+msgstr "Brands"
+
+#: .\products\models.py:57
+msgid "Image"
+msgstr "Image"
+
+#: .\products\models.py:70
+msgid "Price (Toman)"
+msgstr "Price (Toman)"
+
+#: .\products\models.py:76
+msgid "Discount (%)"
+msgstr "Discount (%)"
+
+#: .\products\models.py:80
+#: .\products\templates\products\dashboard\product_list.html:51
+msgid "Stock"
+msgstr "Stock"
+
+#: .\products\models.py:87
+#: .\products\templates\products\dashboard\product_list.html:5
+#: .\products\templates\products\dashboard\product_list.html:9
+#: .\products\templates\products\product_detail.html:4
+#: .\products\templates\products\product_detail.html:11
+#: .\products\templates\products\product_list.html:4
+#: .\products\templates\products\product_list.html:10 .\templates\base.html:31
+#: .\templates\dashboard\base.html:34
+msgid "Products"
+msgstr "Products"
+
+#: .\products\templates\products\dashboard\brand_form.html:4
+#: .\products\templates\products\dashboard\brand_form.html:7
+msgid "Edit brand"
+msgstr "Edit brand"
+
+#: .\products\templates\products\dashboard\brand_form.html:4
+#: .\products\templates\products\dashboard\brand_form.html:7
+msgid "Create brand"
+msgstr "Create brand"
+
+#: .\products\templates\products\dashboard\brand_list.html:10
+msgid "Add brand"
+msgstr "Add brand"
+
+#: .\products\templates\products\dashboard\brand_list.html:43
+msgid "No brands found."
+msgstr "No brands found."
+
+#: .\products\templates\products\dashboard\product_form.html:4
+#: .\products\templates\products\dashboard\product_form.html:7
+msgid "Edit product"
+msgstr "Edit product"
+
+#: .\products\templates\products\dashboard\product_form.html:4
+#: .\products\templates\products\dashboard\product_form.html:7
+msgid "Create product"
+msgstr "Create product"
+
+#: .\products\templates\products\dashboard\product_list.html:10
+msgid "Add product"
+msgstr "Add product"
+
+#: .\products\templates\products\dashboard\product_list.html:15
+#: .\products\templates\products\product_list.html:16
+#: .\products\templates\products\product_list.html:17
+msgid "Search products"
+msgstr "Search products"
+
+#: .\products\templates\products\dashboard\product_list.html:19
+#: .\products\templates\products\product_list.html:22
+msgid "All categories"
+msgstr "All categories"
+
+#: .\products\templates\products\dashboard\product_list.html:27
+#: .\products\templates\products\product_list.html:31
+msgid "All brands"
+msgstr "All brands"
+
+#: .\products\templates\products\dashboard\product_list.html:50
+#: .\products\templates\products\product_detail.html:31
+msgid "Price"
+msgstr "Price"
+
+#: .\products\templates\products\dashboard\product_list.html:94
+#: .\products\templates\products\product_list.html:92
+msgid "No products found."
+msgstr "No products found."
+
+#: .\products\templates\products\product_detail.html:20
+#: .\products\templates\products\product_list.html:50 .\templates\home.html:34
+msgid "No image available"
+msgstr "No image available"
+
+#: .\products\templates\products\product_detail.html:33
+msgid "Discounted price"
+msgstr "Discounted price"
+
+#: .\products\templates\products\product_detail.html:37
+#: .\products\templates\products\product_list.html:65
+msgid "In stock"
+msgstr "In stock"
+
+#: .\products\templates\products\product_detail.html:39
+#: .\products\templates\products\product_list.html:67
+msgid "Out of stock"
+msgstr "Out of stock"
+
+#: .\products\templates\products\product_detail.html:45
+#: .\products\templates\products\product_list.html:73
+msgid "Add to cart"
+msgstr "Add to cart"
+
+#: .\products\templates\products\product_detail.html:48
+msgid "Back to products"
+msgstr "Back to products"
+
+#: .\products\templates\products\product_list.html:11
+#: .\products\templates\products\product_list.html:93 .\templates\home.html:16
+#: .\templates\home.html:56
+msgid "Browse categories"
+msgstr "Browse categories"
+
+#: .\products\templates\products\product_list.html:81
+msgid "Pagination"
+msgstr "Pagination"
+
+#: .\products\validators.py:9
+msgid "Image file too large (maximum 5MB)."
+msgstr "Image file too large (maximum 5MB)."
+
+#: .\templates\base.html:18
+msgid "Skip to content"
+msgstr "Skip to content"
+
+#: .\templates\base.html:19
+msgid "Main navigation"
+msgstr "Main navigation"
+
+#: .\templates\base.html:22 .\templates\dashboard\base.html:21
+msgid "Menu"
+msgstr "Menu"
+
+#: .\templates\base.html:28
+msgid "Home"
+msgstr "Home"
+
+#: .\templates\base.html:44
+msgid "Profile"
+msgstr "Profile"
+
+#: .\templates\base.html:49 .\templates\dashboard\base.html:44
+msgid "Logout"
+msgstr "Logout"
+
+#: .\templates\base.html:64
+msgid "Language"
+msgstr "Language"
+
+#: .\templates\base.html:72
+msgid "OK"
+msgstr "OK"
+
+#: .\templates\base.html:84 .\templates\dashboard\base.html:54
+msgid "Close"
+msgstr "Close"
+
+#: .\templates\base.html:93
+msgid "minishop - educational store"
+msgstr "minishop - educational store"
+
+#: .\templates\dashboard\base.html:8
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: .\templates\dashboard\base.html:33
+msgid "Overview"
+msgstr "Overview"
+
+#: .\templates\dashboard\base.html:39
+msgid "Reports"
+msgstr "Reports"
+
+#: .\templates\dashboard\base.html:40
+msgid "Back to storefront"
+msgstr "Back to storefront"
+
+#: .\templates\dashboard\home.html:4 .\templates\dashboard\home.html:7
+msgid "Dashboard overview"
+msgstr "Dashboard overview"
+
+#: .\templates\dashboard\home.html:12
+msgid "Total products"
+msgstr "Total products"
+
+#: .\templates\dashboard\home.html:18
+msgid "Active products"
+msgstr "Active products"
+
+#: .\templates\dashboard\home.html:24
+msgid "Total categories"
+msgstr "Total categories"
+
+#: .\templates\dashboard\home.html:30
+msgid "Total brands"
+msgstr "Total brands"
+
+#: .\templates\dashboard\home.html:36
+msgid "Total users"
+msgstr "Total users"
+
+#: .\templates\dashboard\home.html:48
+msgid "Pending orders"
+msgstr "Pending orders"
+
+#: .\templates\dashboard\home.html:66
+msgid "Recent orders"
+msgstr "Recent orders"
+
+#: .\templates\home.html:4
+msgid "minishop | Home"
+msgstr "minishop | Home"
+
+#: .\templates\home.html:12
+msgid "Welcome to minishop"
+msgstr "Welcome to minishop"
+
+#: .\templates\home.html:13
+msgid ""
+"This is an educational Django project. Products, cart, and orders will be "
+"added in later steps."
+msgstr ""
+"This is an educational Django project. Products, cart, and orders will be "
+"added in later steps."
+
+#: .\templates\home.html:15
+msgid "Discover products"
+msgstr "Discover products"
+
+#: .\templates\home.html:25
+msgid "Recent products"
+msgstr "Recent products"
+
+#: .\templates\home.html:51
+msgid "View all products"
+msgstr "View all products"
+
+#: .\templates\home.html:55
+msgid "No products available yet."
+msgstr "No products available yet."
+
+#: .\templates\home.html:60
+msgid "Page direction: left to right"
+msgstr "Page direction: left to right"

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% load i18n static %}
+
+{% block title %}{% translate "Log in" %} | {% translate "minishop" %}{% endblock %}
+
+{% block extra_css %}<link href="{% static 'accounts/css/accounts.css' %}" rel="stylesheet">{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-7 col-lg-5">
+    <div class="app-card">
+      <div class="card-body p-4">
+        <h1 class="h3 mb-3 page-title">{% translate "Welcome back" %}</h1>
+        <form method="post" novalidate class="auth-form">
+          {% csrf_token %}
+          {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+          {% include 'accounts/_form.html' %}
+          <button type="submit" class="btn btn-primary w-100">{% translate "Log in" %}</button>
+        </form>
+        <p class="mt-3 mb-0 small text-muted">
+          {% translate "Don't have an account?" %} <a href="{% url 'accounts:register' %}">{% translate "Register" %}</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

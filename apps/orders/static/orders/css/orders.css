@@ -1,0 +1,22 @@
+.order-form input[type="text"],
+.order-form input[type="email"],
+.order-form textarea {
+  width: 100%;
+  padding: .5rem .75rem;
+  border: 1px solid var(--minishop-border);
+  border-radius: var(--minishop-radius);
+  background-color: var(--minishop-surface);
+  color: var(--minishop-text);
+}
+
+.order-form textarea:focus,
+.order-form input:focus {
+  border-color: var(--minishop-blue);
+  outline: none;
+  box-shadow: 0 0 0 .2rem rgba(27, 110, 194, .2);
+}
+
+.order-table td,
+.order-table th {
+  vertical-align: middle;
+}
